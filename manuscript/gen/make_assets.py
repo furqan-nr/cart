@@ -560,7 +560,7 @@ def fig_effects(ex):
     ax.set_xlabel("Geometric-mean ratio of first-detection cost, OA / comparator (log scale)", fontsize=8, color=INK)
     ax.text(1.02, 0.42, "earlier/later/\ntied", fontsize=6.5, color=MUTED, ha="left", va="bottom",
             transform=ax.get_yaxis_transform())
-    ax.text(0.011, 0.42, "favours OA", fontsize=6.5, color=MUTED, ha="left", va="bottom")
+    ax.text(0.011, 0.42, "favors OA", fontsize=6.5, color=MUTED, ha="left", va="bottom")
     _style(ax)
     ax.yaxis.grid(False)
     ax.xaxis.grid(True, color=GRID, lw=0.6)
