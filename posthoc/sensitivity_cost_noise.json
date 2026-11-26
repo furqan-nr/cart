@@ -1,0 +1,5729 @@
+{
+ "note": "exploratory, not registered",
+ "grid": [
+  "0.005",
+  "0.0075",
+  "0.01",
+  "0.015",
+  "0.02",
+  "0.03",
+  "0.05",
+  "0.075",
+  "0.1"
+ ],
+ "sigmas": [
+  0.1,
+  0.2,
+  0.3,
+  0.5
+ ],
+ "replicates": 50,
+ "cohorts": {
+  "C260": {
+   "unperturbed": {
+    "grid": {
+     "0.005": {
+      "OA": 16,
+      "OA_spend_mean": 1.0395509947596215,
+      "OA_spend_max": 1.3035141689841139,
+      "OA_lane_open": false,
+      "CI": 16,
+      "AC": 13,
+      "AC_costaware": 10,
+      "OO": 9
+     },
+     "0.0075": {
+      "OA": 13,
+      "OA_spend_mean": 1.274756965598899,
+      "OA_spend_max": 1.4567197927171298,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 14,
+      "AC_costaware": 13,
+      "OO": 9
+     },
+     "0.01": {
+      "OA": 15,
+      "OA_spend_mean": 1.2220536335931866,
+      "OA_spend_max": 1.3529331778741789,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 14,
+      "AC_costaware": 16,
+      "OO": 9
+     },
+     "0.015": {
+      "OA": 18,
+      "OA_spend_mean": 1.1530205523145376,
+      "OA_spend_max": 1.2452275078413695,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "OO": 9
+     },
+     "0.02": {
+      "OA": 18,
+      "OA_spend_mean": 1.1361177612337034,
+      "OA_spend_max": 1.2072652595568745,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 18,
+      "OO": 9
+     },
+     "0.03": {
+      "OA": 18,
+      "OA_spend_mean": 1.0869966600527792,
+      "OA_spend_max": 1.1481490460228343,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 17,
+      "AC_costaware": 18,
+      "OO": 9
+     },
+     "0.05": {
+      "OA": 18,
+      "OA_spend_mean": 1.0580831449944128,
+      "OA_spend_max": 1.1199190924453353,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 18,
+      "AC_costaware": 18,
+      "OO": 10
+     },
+     "0.075": {
+      "OA": 18,
+      "OA_spend_mean": 1.0630887774096731,
+      "OA_spend_max": 1.1092770924185777,
+      "OA_lane_open": true,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "OO": 10
+     },
+     "0.1": {
+      "OA": 18,
+      "OA_spend_mean": 1.0658958040116941,
+      "OA_spend_max": 1.1175616458177515,
+      "OA_lane_open": true,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "OO": 10
+     }
+    },
+    "first": {
+     "OA_vs_AC": {
+      "wins": 14,
+      "losses": 4,
+      "p": 0.01544189453125
+     },
+     "OA_vs_CI": {
+      "wins": 10,
+      "losses": 7,
+      "p": 0.3145294189453125
+     }
+    }
+   },
+   "full_suite_estimate_s": 1310.1608298829997,
+   "item_sigma_0.1": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 14.44,
+       "min": 10,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.72,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 11.64,
+       "min": 3,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 11.64,
+       "min": 1,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.7,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.3,
+      "OA_lane_open": 0.3,
+      "OA_spend_mean": {
+       "mean": 1.185268548239424,
+       "max": 1.5563872463267325
+      },
+      "OA_spend_max": 1.8210062589131784
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.82,
+       "min": 12,
+       "max": 15
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.92,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.46,
+       "min": 11,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 1.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.260159309124003,
+       "max": 1.3909691563534232
+      },
+      "OA_spend_max": 1.5716507197952798
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.94,
+       "min": 14,
+       "max": 15
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.98,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 15.48,
+       "min": 15,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 1.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2097241385613098,
+       "max": 1.3133413916555274
+      },
+      "OA_spend_max": 1.444899720112164
+     },
+     "0.015": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.12,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.157019361257449,
+       "max": 1.2300222528146494
+      },
+      "OA_spend_max": 1.322475576901488
+     },
+     "0.02": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.02,
+       "min": 15,
+       "max": 16
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.130595125827231,
+       "max": 1.186214443867922
+      },
+      "OA_spend_max": 1.258126730973277
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 17.02,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0992203632814899,
+       "max": 1.1452060221200135
+      },
+      "OA_spend_max": 1.206418033508001
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.74,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.07240657212795,
+       "max": 1.101372067342093
+      },
+      "OA_spend_max": 1.167324619051979
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.062534991781833,
+       "max": 1.1072746313074895
+      },
+      "OA_spend_max": 1.1707385426085197
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0407686352596073,
+       "max": 1.0705513620498035
+      },
+      "OA_spend_max": 1.1218286847663184
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 14.0,
+      "wins_min": 13,
+      "wins_max": 14,
+      "share_p_below_0_05": 1.0
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.5,
+      "wins_min": 10,
+      "wins_max": 11,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "item_sigma_0.2": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 14.36,
+       "min": 10,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.5,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 12.22,
+       "min": 4,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.16,
+       "min": 4,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.66,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.34,
+      "OA_lane_open": 0.34,
+      "OA_spend_mean": {
+       "mean": 1.2289512624091803,
+       "max": 1.7471617305470373
+      },
+      "OA_spend_max": 2.0188878377901647
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.9,
+       "min": 12,
+       "max": 16
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.88,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.54,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.04,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.96,
+      "OA_lane_open": 0.96,
+      "OA_spend_mean": {
+       "mean": 1.2651742356357452,
+       "max": 1.5246892897708766
+      },
+      "OA_spend_max": 1.7022878813529645
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.14,
+       "min": 13,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.96,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.44,
+       "min": 13,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.22,
+      "OA_gt_CI": 0.14,
+      "OA_lt_CI": 0.78,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2066898412591978,
+       "max": 1.4063938445320303
+      },
+      "OA_spend_max": 1.5419067839787823
+     },
+     "0.015": {
+      "OA": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.98,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.08,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1628226668111474,
+       "max": 1.2945191931551985
+      },
+      "OA_spend_max": 1.3876413482475145
+     },
+     "0.02": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.06,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.88,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1287119286464387,
+       "max": 1.2328199705364944
+      },
+      "OA_spend_max": 1.3032090810197827
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.94,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1131689657604016,
+       "max": 1.2123346773396326
+      },
+      "OA_spend_max": 1.2852616644657973
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.04,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.8,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.98,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0726249641163788,
+       "max": 1.1666301454437429
+      },
+      "OA_spend_max": 1.2289421890164287
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.076392544125477,
+       "max": 1.154127506125015
+      },
+      "OA_spend_max": 1.2185177026313818
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0508539724276422,
+       "max": 1.1239479570860045
+      },
+      "OA_spend_max": 1.1927520499827098
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 14.0,
+      "wins_min": 13,
+      "wins_max": 14,
+      "share_p_below_0_05": 1.0
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 8,
+      "wins_max": 11,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "item_sigma_0.3": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 14.54,
+       "min": 11,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.56,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 12.84,
+       "min": 5,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.78,
+       "min": 4,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.66,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.34,
+      "OA_lane_open": 0.34,
+      "OA_spend_mean": {
+       "mean": 1.2486157414917292,
+       "max": 1.755467655011178
+      },
+      "OA_spend_max": 2.0267080610530686
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 14.04,
+       "min": 11,
+       "max": 16
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.68,
+       "min": 7,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 13.7,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.1,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.9,
+      "OA_lane_open": 0.92,
+      "OA_spend_mean": {
+       "mean": 1.25818942469277,
+       "max": 1.5331657325709378
+      },
+      "OA_spend_max": 1.7107283949253762
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.66,
+       "min": 11,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.96,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.24,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.46,
+      "OA_gt_CI": 0.42,
+      "OA_lt_CI": 0.54,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1949141959258678,
+       "max": 1.4239673679519123
+      },
+      "OA_spend_max": 1.5570000836325102
+     },
+     "0.015": {
+      "OA": {
+       "mean": 17.94,
+       "min": 16,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.78,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.32,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.98,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1567694675211877,
+       "max": 1.3246477065517972
+      },
+      "OA_spend_max": 1.4148816656085401
+     },
+     "0.02": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.14,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.8,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.119342209293581,
+       "max": 1.232155623089279
+      },
+      "OA_spend_max": 1.3131911360864166
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.7,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1086541084052834,
+       "max": 1.198707504377498
+      },
+      "OA_spend_max": 1.2739903122293632
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.66,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0782413302330598,
+       "max": 1.1859378090855033
+      },
+      "OA_spend_max": 1.2516382444637968
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.076602024507805,
+       "max": 1.1566465834419903
+      },
+      "OA_spend_max": 1.2208446769059387
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0364929542231722,
+       "max": 1.097877986486589
+      },
+      "OA_spend_max": 1.1594102556444528
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 13.5,
+      "wins_min": 12,
+      "wins_max": 15,
+      "share_p_below_0_05": 0.98
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 8,
+      "wins_max": 12,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "item_sigma_0.5": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 14.32,
+       "min": 11,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.4,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 12.94,
+       "min": 4,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 13.02,
+       "min": 6,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.56,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.44,
+      "OA_lane_open": 0.46,
+      "OA_spend_mean": {
+       "mean": 1.3933983814894024,
+       "max": 2.098674804893154
+      },
+      "OA_spend_max": 2.371135447605504
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 14.6,
+       "min": 10,
+       "max": 17
+      },
+      "CI": {
+       "mean": 15.96,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.62,
+       "min": 7,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.02,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.36,
+      "OA_gt_CI": 0.16,
+      "OA_lt_CI": 0.64,
+      "OA_lane_open": 0.84,
+      "OA_spend_mean": {
+       "mean": 1.2966509095098682,
+       "max": 1.7215844927656538
+      },
+      "OA_spend_max": 1.9028430241060394
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.92,
+       "min": 12,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.04,
+       "min": 11,
+       "max": 16
+      },
+      "AC_costaware": {
+       "mean": 15.32,
+       "min": 11,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.62,
+      "OA_gt_CI": 0.46,
+      "OA_lt_CI": 0.36,
+      "OA_lane_open": 0.96,
+      "OA_spend_mean": {
+       "mean": 1.2289328817368694,
+       "max": 1.6084609266163095
+      },
+      "OA_spend_max": 1.746470706198898
+     },
+     "0.015": {
+      "OA": {
+       "mean": 17.7,
+       "min": 14,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.92,
+       "min": 13,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 16.5,
+       "min": 14,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.96,
+      "OA_gt_CI": 0.96,
+      "OA_lt_CI": 0.04,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1649309863457478,
+       "max": 1.4604610485284584
+      },
+      "OA_spend_max": 1.5542890033700014
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.26,
+       "min": 14,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.62,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1256721528110798,
+       "max": 1.3525202013005369
+      },
+      "OA_spend_max": 1.4396285916809486
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.02,
+       "min": 16,
+       "max": 17
+      },
+      "AC": {
+       "mean": 16.48,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.105164421226784,
+       "max": 1.3525541811286657
+      },
+      "OA_spend_max": 1.4235325858173644
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.18,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.92,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.48,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.92,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1015088595011617,
+       "max": 1.2750183067611582
+      },
+      "OA_spend_max": 1.3269195155798026
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.88,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.06,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0823622076527553,
+       "max": 1.2467407218603384
+      },
+      "OA_spend_max": 1.3042209807116485
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0386842801804768,
+       "max": 1.21191239378019
+      },
+      "OA_spend_max": 1.356205795328708
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.8,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 11,
+      "wins_max": 15,
+      "share_p_below_0_05": 0.84
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 7,
+      "wins_max": 12,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.1": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 14.46,
+       "min": 10,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.58,
+       "min": 13,
+       "max": 16
+      },
+      "AC": {
+       "mean": 11.58,
+       "min": 7,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.18,
+       "min": 9,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.72,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.26,
+      "OA_lane_open": 0.26,
+      "OA_spend_mean": {
+       "mean": 1.1761071741195324,
+       "max": 1.6312056633296443
+      },
+      "OA_spend_max": 1.8991795489887002
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.4,
+       "min": 12,
+       "max": 15
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.94,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.5,
+       "min": 11,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 1.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2700701298578527,
+       "max": 1.434195328317605
+      },
+      "OA_spend_max": 1.6125988380031067
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.98,
+       "min": 14,
+       "max": 15
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.92,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 15.54,
+       "min": 15,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 1.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2177616585355597,
+       "max": 1.340293109032629
+      },
+      "OA_spend_max": 1.4743200913527252
+     },
+     "0.015": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.98,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1638005625174788,
+       "max": 1.2466136979177143
+      },
+      "OA_spend_max": 1.3409597441739194
+     },
+     "0.02": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.13465100915173,
+       "max": 1.2118337991947805
+      },
+      "OA_spend_max": 1.2836064810456378
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.9,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1033381584287383,
+       "max": 1.1796564321695928
+      },
+      "OA_spend_max": 1.2410916721411474
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.62,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0717486558290368,
+       "max": 1.1485924323597327
+      },
+      "OA_spend_max": 1.2134573521954295
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0642946642413373,
+       "max": 1.1518984892021518
+      },
+      "OA_spend_max": 1.2173101630042504
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0464435515179735,
+       "max": 1.1786520743446132
+      },
+      "OA_spend_max": 1.2574670679760136
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 14.0,
+      "wins_min": 14,
+      "wins_max": 14,
+      "share_p_below_0_05": 1.0
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.2": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 13.3,
+       "min": 10,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15,
+       "min": 13,
+       "max": 16
+      },
+      "AC": {
+       "mean": 12.78,
+       "min": 8,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.38,
+       "min": 11,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.98,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.44,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.48,
+      "OA_lane_open": 0.48,
+      "OA_spend_mean": {
+       "mean": 1.2941286365957083,
+       "max": 1.6787695953046402
+      },
+      "OA_spend_max": 1.947189072220774
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.42,
+       "min": 10,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.98,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.68,
+       "min": 10,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.06,
+       "min": 8,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.06,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.94,
+      "OA_lane_open": 0.94,
+      "OA_spend_mean": {
+       "mean": 1.2572706233850295,
+       "max": 1.5256012220417916
+      },
+      "OA_spend_max": 1.7050205532904144
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.08,
+       "min": 13,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.08,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.32,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.22,
+      "OA_gt_CI": 0.16,
+      "OA_lt_CI": 0.78,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2112815661737684,
+       "max": 1.4948183872945402
+      },
+      "OA_spend_max": 1.6323921430248158
+     },
+     "0.015": {
+      "OA": {
+       "mean": 17.9,
+       "min": 15,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.9,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.32,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.98,
+      "OA_gt_CI": 0.98,
+      "OA_lt_CI": 0.02,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1726278629129672,
+       "max": 1.4518738360905037
+      },
+      "OA_spend_max": 1.5481006176784176
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.12,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.84,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1446938189974982,
+       "max": 1.4073665446250536
+      },
+      "OA_spend_max": 1.4903961829055403
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.56,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.123379253590323,
+       "max": 1.3992396685436916
+      },
+      "OA_spend_max": 1.4832407539158388
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.08,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.62,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.96,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0968278892433898,
+       "max": 1.3798272879591467
+      },
+      "OA_spend_max": 1.4519023981886712
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.88,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.06,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0848643391794999,
+       "max": 1.349998945300658
+      },
+      "OA_spend_max": 1.4153120293627746
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.066599126604594,
+       "max": 1.3448067179322303
+      },
+      "OA_spend_max": 1.43739204980519
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.82,
+     "OA_vs_AC": {
+      "wins_median": 14.0,
+      "wins_min": 14,
+      "wins_max": 14,
+      "share_p_below_0_05": 1.0
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.3": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 13.78,
+       "min": 11,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.18,
+       "min": 13,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13,
+       "min": 7,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.26,
+       "min": 6,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.48,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.44,
+      "OA_lane_open": 0.44,
+      "OA_spend_mean": {
+       "mean": 1.3328391248201488,
+       "max": 1.8336118906215606
+      },
+      "OA_spend_max": 2.106906122392952
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.62,
+       "min": 11,
+       "max": 17
+      },
+      "CI": {
+       "mean": 15.84,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.66,
+       "min": 7,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.24,
+       "min": 10,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.16,
+      "OA_gt_CI": 0.02,
+      "OA_lt_CI": 0.84,
+      "OA_lane_open": 0.92,
+      "OA_spend_mean": {
+       "mean": 1.2981594575633344,
+       "max": 1.676207823570279
+      },
+      "OA_spend_max": 1.8635989365910317
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.16,
+       "min": 12,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.04,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.16,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.34,
+      "OA_gt_CI": 0.22,
+      "OA_lt_CI": 0.66,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2303347725582885,
+       "max": 1.6102016668607537
+      },
+      "OA_spend_max": 1.7540732816024442
+     },
+     "0.015": {
+      "OA": {
+       "mean": 17.8,
+       "min": 16,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.8,
+       "min": 14,
+       "max": 16
+      },
+      "AC_costaware": {
+       "mean": 16.42,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.92,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1836225053511191,
+       "max": 1.5482335684890998
+      },
+      "OA_spend_max": 1.6655277293410446
+     },
+     "0.02": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.08,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.74,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.147943094774021,
+       "max": 1.4772393644925692
+      },
+      "OA_spend_max": 1.5720571525053975
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.66,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1289172209531901,
+       "max": 1.4971305020148522
+      },
+      "OA_spend_max": 1.5883683824418982
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.18,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.9,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.6,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.92,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1053165835194914,
+       "max": 1.4831520195672472
+      },
+      "OA_spend_max": 1.578250753538897
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.92,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.98,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.04,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.09275947525382,
+       "max": 1.4875393217984867
+      },
+      "OA_spend_max": 1.5930144866360003
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0640779678099348,
+       "max": 1.4708420782354312
+      },
+      "OA_spend_max": 1.6591366957552176
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.74,
+     "OA_vs_AC": {
+      "wins_median": 14.0,
+      "wins_min": 14,
+      "wins_max": 14,
+      "share_p_below_0_05": 1.0
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.5": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 13.56,
+       "min": 9,
+       "max": 16
+      },
+      "CI": {
+       "mean": 14.7,
+       "min": 12,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.06,
+       "min": 7,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.08,
+       "min": 8,
+       "max": 16
+      },
+      "OO": {
+       "mean": 8.82,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.4,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.42,
+      "OA_lane_open": 0.5,
+      "OA_spend_mean": {
+       "mean": 1.4294668738885004,
+       "max": 2.401284827546967
+      },
+      "OA_spend_max": 2.688301542883314
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 14.58,
+       "min": 11,
+       "max": 17
+      },
+      "CI": {
+       "mean": 15.66,
+       "min": 13,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.72,
+       "min": 8,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.12,
+       "min": 10,
+       "max": 16
+      },
+      "OO": {
+       "mean": 8.98,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.46,
+      "OA_gt_CI": 0.1,
+      "OA_lt_CI": 0.52,
+      "OA_lane_open": 0.7,
+      "OA_spend_mean": {
+       "mean": 1.3220556767388452,
+       "max": 2.248343472273816
+      },
+      "OA_spend_max": 2.449662769228952
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.48,
+       "min": 10,
+       "max": 18
+      },
+      "CI": {
+       "mean": 15.92,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.04,
+       "min": 10,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.38,
+       "min": 4,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.62,
+      "OA_gt_CI": 0.38,
+      "OA_lt_CI": 0.38,
+      "OA_lane_open": 0.86,
+      "OA_spend_mean": {
+       "mean": 1.247373646797447,
+       "max": 2.1165387072854807
+      },
+      "OA_spend_max": 2.286244668730805
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.74,
+       "min": 11,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.62,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.98,
+       "min": 11,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.76,
+      "OA_gt_CI": 0.68,
+      "OA_lt_CI": 0.22,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.160599262393527,
+       "max": 2.0750728620528083
+      },
+      "OA_spend_max": 2.2003794757452946
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.72,
+       "min": 15,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.38,
+       "min": 14,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.1,
+       "min": 15,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.94,
+      "OA_gt_CI": 0.92,
+      "OA_lt_CI": 0.06,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1446060651840078,
+       "max": 1.970165248185543
+      },
+      "OA_spend_max": 2.1057993229704097
+     },
+     "0.03": {
+      "OA": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.08,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 16.62,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 17.9,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.04,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.96,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1350584857393586,
+       "max": 2.0541921606434306
+      },
+      "OA_spend_max": 2.2089918253713763
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.74,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.8,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.36,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.64,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1304698521422363,
+       "max": 2.0074962209422225
+      },
+      "OA_spend_max": 2.164608957537843
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.56,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.82,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.22,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1004756225848185,
+       "max": 1.9611227709805752
+      },
+      "OA_spend_max": 2.2121822610069573
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.92,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.98,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.04,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0411250845804367,
+       "max": 1.8716174882650543
+      },
+      "OA_spend_max": 2.0601006361722978
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.62,
+     "OA_vs_AC": {
+      "wins_median": 14.0,
+      "wins_min": 13,
+      "wins_max": 14,
+      "share_p_below_0_05": 1.0
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 11,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   }
+  },
+  "C231": {
+   "unperturbed": {
+    "grid": {
+     "0.005": {
+      "OA": 12,
+      "OA_spend_mean": 1.37972943292495,
+      "OA_spend_max": 1.6253579785105348,
+      "OA_lane_open": true,
+      "CI": 13,
+      "AC": 13,
+      "AC_costaware": 11,
+      "OO": 8
+     },
+     "0.0075": {
+      "OA": 13,
+      "OA_spend_mean": 1.2647002261202012,
+      "OA_spend_max": 1.4313146730574873,
+      "OA_lane_open": true,
+      "CI": 14,
+      "AC": 14,
+      "AC_costaware": 14,
+      "OO": 9
+     },
+     "0.01": {
+      "OA": 15,
+      "OA_spend_mean": 1.2013024297731318,
+      "OA_spend_max": 1.3314505046769234,
+      "OA_lane_open": true,
+      "CI": 15,
+      "AC": 14,
+      "AC_costaware": 14,
+      "OO": 9
+     },
+     "0.015": {
+      "OA": 16,
+      "OA_spend_mean": 1.151023053832615,
+      "OA_spend_max": 1.2417851128570074,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "OO": 9
+     },
+     "0.02": {
+      "OA": 18,
+      "OA_spend_mean": 1.130545244380201,
+      "OA_spend_max": 1.202647503395899,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "OO": 9
+     },
+     "0.03": {
+      "OA": 18,
+      "OA_spend_mean": 1.0833949112445667,
+      "OA_spend_max": 1.1376333837056876,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 17,
+      "AC_costaware": 18,
+      "OO": 9
+     },
+     "0.05": {
+      "OA": 18,
+      "OA_spend_mean": 1.0705938558133945,
+      "OA_spend_max": 1.1217345120465578,
+      "OA_lane_open": true,
+      "CI": 16,
+      "AC": 18,
+      "AC_costaware": 18,
+      "OO": 9
+     },
+     "0.075": {
+      "OA": 18,
+      "OA_spend_mean": 1.052733561040453,
+      "OA_spend_max": 1.10443213896704,
+      "OA_lane_open": true,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "OO": 10
+     },
+     "0.1": {
+      "OA": 18,
+      "OA_spend_mean": 1.0243505401830941,
+      "OA_spend_max": 1.067360549351571,
+      "OA_lane_open": true,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "OO": 10
+     }
+    },
+    "first": {
+     "OA_vs_AC": {
+      "wins": 13,
+      "losses": 5,
+      "p": 0.048126220703125
+     },
+     "OA_vs_CI": {
+      "wins": 10,
+      "losses": 7,
+      "p": 0.3145294189453125
+     }
+    }
+   },
+   "full_suite_estimate_s": 1396.1713788609986,
+   "item_sigma_0.1": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 11.9,
+       "min": 9,
+       "max": 14
+      },
+      "CI": {
+       "mean": 13.24,
+       "min": 13,
+       "max": 14
+      },
+      "AC": {
+       "mean": 12.42,
+       "min": 7,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 10.8,
+       "min": 3,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8,
+       "min": 8,
+       "max": 8
+      },
+      "OA_ge_all_others": 0.2,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.8,
+      "OA_lane_open": 0.8,
+      "OA_spend_mean": {
+       "mean": 1.3185633846821423,
+       "max": 1.5467718713533598
+      },
+      "OA_spend_max": 1.7982463176175936
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 12.86,
+       "min": 12,
+       "max": 13
+      },
+      "CI": {
+       "mean": 14.24,
+       "min": 14,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.98,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.44,
+       "min": 11,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 1.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.251955498693125,
+       "max": 1.3749873782284172
+      },
+      "OA_spend_max": 1.543041883791378
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.6,
+       "min": 13,
+       "max": 15
+      },
+      "CI": {
+       "mean": 15.02,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.94,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 14.54,
+       "min": 14,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.78,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.22,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1923927542948907,
+       "max": 1.2912454083765312
+      },
+      "OA_spend_max": 1.4203181818679764
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.2,
+       "min": 16,
+       "max": 17
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.2,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1430499826912046,
+       "max": 1.196238117756889
+      },
+      "OA_spend_max": 1.2886267613276186
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.84,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1090303918144018,
+       "max": 1.1579440077044048
+      },
+      "OA_spend_max": 1.2308614169214307
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.58,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0797503058321087,
+       "max": 1.1185536776347162
+      },
+      "OA_spend_max": 1.1772203614245376
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.060053693667315,
+       "max": 1.0865745897023018
+      },
+      "OA_spend_max": 1.1403430078181866
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.7,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.18,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0510395111281046,
+       "max": 1.098462162853471
+      },
+      "OA_spend_max": 1.1540334182525613
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.027409604358539,
+       "max": 1.073908583094705
+      },
+      "OA_spend_max": 1.1169189557532604
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 13,
+      "share_p_below_0_05": 0.54
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "item_sigma_0.2": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 12.14,
+       "min": 11,
+       "max": 14
+      },
+      "CI": {
+       "mean": 13.48,
+       "min": 13,
+       "max": 14
+      },
+      "AC": {
+       "mean": 12.92,
+       "min": 5,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 11.24,
+       "min": 7,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.16,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.18,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.78,
+      "OA_lane_open": 0.78,
+      "OA_spend_mean": {
+       "mean": 1.376254603393846,
+       "max": 1.70356930026277
+      },
+      "OA_spend_max": 1.9527858721929614
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 12.8,
+       "min": 11,
+       "max": 15
+      },
+      "CI": {
+       "mean": 14.46,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.96,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.24,
+       "min": 11,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.02,
+      "OA_gt_CI": 0.02,
+      "OA_lt_CI": 0.98,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2819370438220947,
+       "max": 1.4799904472066603
+      },
+      "OA_spend_max": 1.6517373582135995
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.8,
+       "min": 13,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.42,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.98,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 14.7,
+       "min": 14,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.46,
+      "OA_gt_CI": 0.14,
+      "OA_lt_CI": 0.5,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.219312763211624,
+       "max": 1.3809772256855224
+      },
+      "OA_spend_max": 1.5115331455380443
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.5,
+       "min": 15,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.98,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.98,
+      "OA_gt_CI": 0.5,
+      "OA_lt_CI": 0.02,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1665602639644985,
+       "max": 1.2713290977187253
+      },
+      "OA_spend_max": 1.366357575688825
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.82,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.08,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.119426886370594,
+       "max": 1.212825995111905
+      },
+      "OA_spend_max": 1.2855023410264934
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.66,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0921093500549173,
+       "max": 1.169963726596518
+      },
+      "OA_spend_max": 1.2286854029812242
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0734780594177766,
+       "max": 1.1459102121567386
+      },
+      "OA_spend_max": 1.2025910414019356
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.62,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.22,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0690615822510443,
+       "max": 1.1299255658674106
+      },
+      "OA_spend_max": 1.1845116308208319
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0452475970285648,
+       "max": 1.0931048762660884
+      },
+      "OA_spend_max": 1.1561801483259933
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 14,
+      "share_p_below_0_05": 0.56
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 8,
+      "wins_max": 11,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "item_sigma_0.3": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 12.34,
+       "min": 10,
+       "max": 14
+      },
+      "CI": {
+       "mean": 13.74,
+       "min": 13,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.12,
+       "min": 6,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 11.58,
+       "min": 8,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.26,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.18,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.78,
+      "OA_lane_open": 0.8,
+      "OA_spend_mean": {
+       "mean": 1.423189110623609,
+       "max": 1.9099520304016653
+      },
+      "OA_spend_max": 2.1647136279684576
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.38,
+       "min": 12,
+       "max": 16
+      },
+      "CI": {
+       "mean": 14.84,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.92,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.4,
+       "min": 5,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.26,
+      "OA_gt_CI": 0.06,
+      "OA_lt_CI": 0.74,
+      "OA_lane_open": 0.96,
+      "OA_spend_mean": {
+       "mean": 1.314086727257107,
+       "max": 1.64537882370211
+      },
+      "OA_spend_max": 1.817631472293561
+     },
+     "0.01": {
+      "OA": {
+       "mean": 15.02,
+       "min": 13,
+       "max": 17
+      },
+      "CI": {
+       "mean": 15.62,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14,
+       "min": 14,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 14.84,
+       "min": 12,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.52,
+      "OA_gt_CI": 0.16,
+      "OA_lt_CI": 0.48,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2452039567226674,
+       "max": 1.5314612216873873
+      },
+      "OA_spend_max": 1.662336286676611
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.82,
+       "min": 16,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.86,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.98,
+       "min": 15,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.66,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.18014247080158,
+       "max": 1.3613286258188917
+      },
+      "OA_spend_max": 1.4547311648733716
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.8,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.28,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1349261199923308,
+       "max": 1.2874523459944909
+      },
+      "OA_spend_max": 1.3657991312324815
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.08,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.94,
+       "min": 17,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1043764132337994,
+       "max": 1.2238848148450454
+      },
+      "OA_spend_max": 1.2823020319997445
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.32,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.92,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.84,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0938751242421767,
+       "max": 1.1913517888511853
+      },
+      "OA_spend_max": 1.25702236008574
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.46,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.92,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.28,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0699676966802083,
+       "max": 1.1500804029768292
+      },
+      "OA_spend_max": 1.2018545716421556
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0363884252504383,
+       "max": 1.1394589216026538
+      },
+      "OA_spend_max": 1.2057198630109007
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.94,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 14,
+      "share_p_below_0_05": 0.58
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 8,
+      "wins_max": 11,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "item_sigma_0.5": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 13,
+       "min": 11,
+       "max": 15
+      },
+      "CI": {
+       "mean": 13.96,
+       "min": 13,
+       "max": 15
+      },
+      "AC": {
+       "mean": 12.84,
+       "min": 3,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.42,
+       "min": 5,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.58,
+       "min": 7,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.44,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.52,
+      "OA_lane_open": 0.58,
+      "OA_spend_mean": {
+       "mean": 1.4124215147083732,
+       "max": 2.0761234778657727
+      },
+      "OA_spend_max": 2.3294659833617066
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.84,
+       "min": 11,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.08,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.6,
+       "min": 7,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 13.58,
+       "min": 10,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.4,
+      "OA_gt_CI": 0.08,
+      "OA_lt_CI": 0.58,
+      "OA_lane_open": 0.88,
+      "OA_spend_mean": {
+       "mean": 1.3048594553540473,
+       "max": 1.7765599571368778
+      },
+      "OA_spend_max": 1.9555811799843021
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.92,
+       "min": 12,
+       "max": 17
+      },
+      "CI": {
+       "mean": 15.76,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.9,
+       "min": 11,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.76,
+       "min": 10,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.46,
+      "OA_gt_CI": 0.18,
+      "OA_lt_CI": 0.52,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2257482065094307,
+       "max": 1.7071870270761589
+      },
+      "OA_spend_max": 1.8421924067790598
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.94,
+       "min": 15,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.62,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.94,
+       "min": 15,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.98,
+      "OA_gt_CI": 0.74,
+      "OA_lt_CI": 0.02,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1674456027049431,
+       "max": 1.4668778791726007
+      },
+      "OA_spend_max": 1.5603889094503052
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.8,
+       "min": 16,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.04,
+       "min": 14,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 16.6,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.96,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.130710185718223,
+       "max": 1.3102025170975897
+      },
+      "OA_spend_max": 1.3909890027500373
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.04,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 15.9,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 17.88,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.98,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1192149553827373,
+       "max": 1.2817562134209142
+      },
+      "OA_spend_max": 1.3412088706910765
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.4,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.82,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.08,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.8,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1267207777504067,
+       "max": 1.3459103473303842
+      },
+      "OA_spend_max": 1.400701049462441
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.42,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.9,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.3,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.103216085140914,
+       "max": 1.2932633795332196
+      },
+      "OA_spend_max": 1.3398665574848432
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.96,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.02,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0663235711576435,
+       "max": 1.2460179301593528
+      },
+      "OA_spend_max": 1.2977156735143216
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.86,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 11,
+      "wins_max": 16,
+      "share_p_below_0_05": 0.7
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 7,
+      "wins_max": 11,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.1": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 11.66,
+       "min": 10,
+       "max": 13
+      },
+      "CI": {
+       "mean": 13.32,
+       "min": 13,
+       "max": 14
+      },
+      "AC": {
+       "mean": 12.94,
+       "min": 7,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 11,
+       "min": 11,
+       "max": 11
+      },
+      "OO": {
+       "mean": 8.16,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.02,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.98,
+      "OA_lane_open": 0.98,
+      "OA_spend_mean": {
+       "mean": 1.3821800905944508,
+       "max": 1.567196133277856
+      },
+      "OA_spend_max": 1.8183594607640303
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 12.92,
+       "min": 12,
+       "max": 13
+      },
+      "CI": {
+       "mean": 14.3,
+       "min": 14,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.98,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.6,
+       "min": 12,
+       "max": 14
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 1.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2774057614075527,
+       "max": 1.4157229576546866
+      },
+      "OA_spend_max": 1.5809665739368906
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.66,
+       "min": 13,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.24,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14,
+       "min": 14,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 14.7,
+       "min": 14,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.62,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.38,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2136373218794048,
+       "max": 1.3335537320655613
+      },
+      "OA_spend_max": 1.4635870753681992
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.26,
+       "min": 16,
+       "max": 17
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.98,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.26,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1596474575073756,
+       "max": 1.2851001848837185
+      },
+      "OA_spend_max": 1.3816153304238075
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.8,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.1,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1250491337198347,
+       "max": 1.2390773487497724
+      },
+      "OA_spend_max": 1.3109672895552413
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.46,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.093444854971468,
+       "max": 1.2238848148450452
+      },
+      "OA_spend_max": 1.2823020319997445
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0675023555326864,
+       "max": 1.2057913936388986
+      },
+      "OA_spend_max": 1.2614460911788694
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.76,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.14,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0569828093339704,
+       "max": 1.1956090465258333
+      },
+      "OA_spend_max": 1.2526050064618437
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0415457475226721,
+       "max": 1.1773952802520122
+      },
+      "OA_spend_max": 1.2443175903715311
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 1.0,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 13,
+      "share_p_below_0_05": 0.94
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.2": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 12.2,
+       "min": 11,
+       "max": 14
+      },
+      "CI": {
+       "mean": 13.18,
+       "min": 11,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.24,
+       "min": 8,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 11.34,
+       "min": 10,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.18,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.2,
+      "OA_gt_CI": 0.02,
+      "OA_lt_CI": 0.72,
+      "OA_lane_open": 0.8,
+      "OA_spend_mean": {
+       "mean": 1.370332620625443,
+       "max": 1.7249185464991623
+      },
+      "OA_spend_max": 1.9781649840530402
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 12.8,
+       "min": 12,
+       "max": 15
+      },
+      "CI": {
+       "mean": 14.28,
+       "min": 13,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.98,
+       "min": 13,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 13.2,
+       "min": 11,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.94,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.02,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.92,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.27481506836167,
+       "max": 1.5257054165411796
+      },
+      "OA_spend_max": 1.6970151083215743
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.42,
+       "min": 13,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.24,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.02,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.5,
+       "min": 14,
+       "max": 15
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.52,
+      "OA_gt_CI": 0.04,
+      "OA_lt_CI": 0.48,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2109603760663956,
+       "max": 1.4269856728379051
+      },
+      "OA_spend_max": 1.5600370548183125
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.3,
+       "min": 15,
+       "max": 17
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.82,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.96,
+       "min": 15,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.92,
+      "OA_gt_CI": 0.38,
+      "OA_lt_CI": 0.08,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.154469016607429,
+       "max": 1.329345335200665
+      },
+      "OA_spend_max": 1.4251125162178746
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.58,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 16.16,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.113392961787347,
+       "max": 1.3087774391092102
+      },
+      "OA_spend_max": 1.381267698685573
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.28,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.92,
+       "min": 17,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0836608470466182,
+       "max": 1.2639537190354477
+      },
+      "OA_spend_max": 1.3221368905818773
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.02,
+       "min": 16,
+       "max": 17
+      },
+      "AC": {
+       "mean": 17.76,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.02,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0599321434140279,
+       "max": 1.2648368588815588
+      },
+      "OA_spend_max": 1.3200341119609074
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.66,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.74,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.18,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0480559792629112,
+       "max": 1.2691453719637051
+      },
+      "OA_spend_max": 1.3216862365794186
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 10,
+       "min": 10,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0294281956088474,
+       "max": 1.233832044949477
+      },
+      "OA_spend_max": 1.2987658848724708
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.9,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 14,
+      "share_p_below_0_05": 0.78
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.3": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 12.5,
+       "min": 11,
+       "max": 14
+      },
+      "CI": {
+       "mean": 13.34,
+       "min": 11,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.3,
+       "min": 8,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 11.52,
+       "min": 4,
+       "max": 14
+      },
+      "OO": {
+       "mean": 8.4,
+       "min": 7,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.32,
+      "OA_gt_CI": 0.06,
+      "OA_lt_CI": 0.52,
+      "OA_lane_open": 0.6,
+      "OA_spend_mean": {
+       "mean": 1.3580759577989887,
+       "max": 1.9121921257101118
+      },
+      "OA_spend_max": 2.156782799584788
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.1,
+       "min": 12,
+       "max": 15
+      },
+      "CI": {
+       "mean": 14.5,
+       "min": 12,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.8,
+       "min": 9,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.66,
+       "min": 10,
+       "max": 15
+      },
+      "OO": {
+       "mean": 8.96,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.2,
+      "OA_gt_CI": 0.02,
+      "OA_lt_CI": 0.76,
+      "OA_lane_open": 0.94,
+      "OA_spend_mean": {
+       "mean": 1.2746490630072016,
+       "max": 1.6526840611104012
+      },
+      "OA_spend_max": 1.817737292731458
+     },
+     "0.01": {
+      "OA": {
+       "mean": 13.92,
+       "min": 11,
+       "max": 16
+      },
+      "CI": {
+       "mean": 15.5,
+       "min": 14,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.12,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.4,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.28,
+      "OA_gt_CI": 0.0,
+      "OA_lt_CI": 0.72,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.2191784473684286,
+       "max": 1.5378054682507816
+      },
+      "OA_spend_max": 1.665750321423461
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.28,
+       "min": 13,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.66,
+       "min": 14,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 15.76,
+       "min": 14,
+       "max": 16
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.88,
+      "OA_gt_CI": 0.4,
+      "OA_lt_CI": 0.12,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1724551683693603,
+       "max": 1.443140042159817
+      },
+      "OA_spend_max": 1.5356675721876314
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.56,
+       "min": 16,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.02,
+       "min": 14,
+       "max": 16
+      },
+      "AC_costaware": {
+       "mean": 16.48,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.98,
+      "OA_gt_CI": 0.94,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1389779345364843,
+       "max": 1.4402403333905383
+      },
+      "OA_spend_max": 1.5118334167342633
+     },
+     "0.03": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16,
+       "min": 16,
+       "max": 16
+      },
+      "AC": {
+       "mean": 16.22,
+       "min": 15,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 17.88,
+       "min": 17,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 1.0,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1177062685261383,
+       "max": 1.4229268735329543
+      },
+      "OA_spend_max": 1.500350717791004
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.2,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.74,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.14,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.92,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1190361229923542,
+       "max": 1.429395779069171
+      },
+      "OA_spend_max": 1.4810661247381909
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.26,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.74,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.38,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1042903876252943,
+       "max": 1.398099697496796
+      },
+      "OA_spend_max": 1.4922081274909889
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.96,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.98,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.02,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.077777118535123,
+       "max": 1.3801360286401185
+      },
+      "OA_spend_max": 1.4628321890083322
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.7,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 14,
+      "share_p_below_0_05": 0.64
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 10,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   },
+   "class_sigma_0.5": {
+    "grid": {
+     "0.005": {
+      "OA": {
+       "mean": 12.52,
+       "min": 9,
+       "max": 15
+      },
+      "CI": {
+       "mean": 13.26,
+       "min": 11,
+       "max": 15
+      },
+      "AC": {
+       "mean": 13.02,
+       "min": 8,
+       "max": 14
+      },
+      "AC_costaware": {
+       "mean": 12.18,
+       "min": 10,
+       "max": 15
+      },
+      "OO": {
+       "mean": 8.22,
+       "min": 7,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.32,
+      "OA_gt_CI": 0.1,
+      "OA_lt_CI": 0.42,
+      "OA_lane_open": 0.64,
+      "OA_spend_mean": {
+       "mean": 1.4403109148171962,
+       "max": 2.60704207789561
+      },
+      "OA_spend_max": 2.88302249633827
+     },
+     "0.0075": {
+      "OA": {
+       "mean": 13.54,
+       "min": 12,
+       "max": 16
+      },
+      "CI": {
+       "mean": 14.46,
+       "min": 12,
+       "max": 16
+      },
+      "AC": {
+       "mean": 13.86,
+       "min": 11,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 13.16,
+       "min": 11,
+       "max": 16
+      },
+      "OO": {
+       "mean": 8.7,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.34,
+      "OA_gt_CI": 0.16,
+      "OA_lt_CI": 0.56,
+      "OA_lane_open": 0.9,
+      "OA_spend_mean": {
+       "mean": 1.3301266061084058,
+       "max": 2.3456126852641725
+      },
+      "OA_spend_max": 2.540750107884697
+     },
+     "0.01": {
+      "OA": {
+       "mean": 14.38,
+       "min": 12,
+       "max": 17
+      },
+      "CI": {
+       "mean": 15.04,
+       "min": 12,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.16,
+       "min": 13,
+       "max": 15
+      },
+      "AC_costaware": {
+       "mean": 14.28,
+       "min": 6,
+       "max": 16
+      },
+      "OO": {
+       "mean": 8.96,
+       "min": 8,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.46,
+      "OA_gt_CI": 0.2,
+      "OA_lt_CI": 0.48,
+      "OA_lane_open": 0.94,
+      "OA_spend_mean": {
+       "mean": 1.271714661003808,
+       "max": 2.253756780604793
+      },
+      "OA_spend_max": 2.4147026658362654
+     },
+     "0.015": {
+      "OA": {
+       "mean": 16.12,
+       "min": 12,
+       "max": 18
+      },
+      "CI": {
+       "mean": 15.84,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 14.74,
+       "min": 14,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 15.66,
+       "min": 12,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.76,
+      "OA_gt_CI": 0.56,
+      "OA_lt_CI": 0.2,
+      "OA_lane_open": 0.98,
+      "OA_spend_mean": {
+       "mean": 1.21010574226481,
+       "max": 2.082415303560503
+      },
+      "OA_spend_max": 2.1994235928055006
+     },
+     "0.02": {
+      "OA": {
+       "mean": 17.04,
+       "min": 12,
+       "max": 18
+      },
+      "CI": {
+       "mean": 15.94,
+       "min": 15,
+       "max": 16
+      },
+      "AC": {
+       "mean": 15.14,
+       "min": 14,
+       "max": 17
+      },
+      "AC_costaware": {
+       "mean": 16.36,
+       "min": 11,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9,
+       "min": 9,
+       "max": 9
+      },
+      "OA_ge_all_others": 0.9,
+      "OA_gt_CI": 0.86,
+      "OA_lt_CI": 0.06,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.168465643828602,
+       "max": 2.1528003701923124
+      },
+      "OA_spend_max": 2.2692402405030645
+     },
+     "0.03": {
+      "OA": {
+       "mean": 17.88,
+       "min": 17,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.12,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 16.34,
+       "min": 14,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 17.52,
+       "min": 16,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.02,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 0.98,
+      "OA_gt_CI": 0.94,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1464003431986234,
+       "max": 2.067226285177832
+      },
+      "OA_spend_max": 2.1832921262050315
+     },
+     "0.05": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 16.42,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.46,
+       "min": 15,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.16,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.8,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1467986082955386,
+       "max": 2.1563659457340654
+      },
+      "OA_spend_max": 2.2950986181754796
+     },
+     "0.075": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.66,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 17.94,
+       "min": 17,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.54,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.18,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.1205271726273,
+       "max": 2.249891398627232
+      },
+      "OA_spend_max": 2.428047084195053
+     },
+     "0.1": {
+      "OA": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "CI": {
+       "mean": 17.88,
+       "min": 16,
+       "max": 18
+      },
+      "AC": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "AC_costaware": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
+      "OO": {
+       "mean": 9.86,
+       "min": 9,
+       "max": 10
+      },
+      "OA_ge_all_others": 1.0,
+      "OA_gt_CI": 0.06,
+      "OA_lt_CI": 0.0,
+      "OA_lane_open": 1.0,
+      "OA_spend_mean": {
+       "mean": 1.0933991320697876,
+       "max": 2.409688017327686
+      },
+      "OA_spend_max": 2.6367007495621593
+     }
+    },
+    "first": {
+     "claim_C_rule_share": 0.58,
+     "OA_vs_AC": {
+      "wins_median": 13.0,
+      "wins_min": 12,
+      "wins_max": 14,
+      "share_p_below_0_05": 0.7
+     },
+     "OA_vs_CI": {
+      "wins_median": 10.0,
+      "wins_min": 9,
+      "wins_max": 10,
+      "share_p_below_0_05": 0.0
+     }
+    }
+   }
+  }
+ }
+}

@@ -22,7 +22,7 @@ Code, registration, data and reproduction recipes for a pre-registered study of 
 | `data/N260/`, `data/N231/`, `data/C260/`, `data/C231/` | Registration R2: calibration sessions (estimate) and labeling sessions (claims), Qiskit 2.6.0 and 2.3.1 |
 | `results/` | Registered analysis output |
 | `reanalysis/` | Separate re-analysis of both registrations from the raw data, value-by-value comparison (0 differences) and label-rule checks |
-| `posthoc/` | Post hoc (exploratory): diagnosis of R1's claim C, estimator preview, exploratory analyses of the paper (`exploratory_p3.py`, `exploratory_p3_extra.py`, `exploratory_p3_denominator.py`) |
+| `posthoc/` | Post hoc (exploratory): diagnosis of R1's claim C, estimator preview, exploratory analyses of the paper (`exploratory_p3.py`, `exploratory_p3_extra.py`, `exploratory_p3_denominator.py`) and a sensitivity analysis of the cost estimate (`sensitivity_cost_noise.py`) |
 | `casestudy/` | Historical-fault case study: hashed protocol, snapshot and analysis scripts, per-release data, results (`CASE_STUDY_RESULTS.md`), scoping notes |
 | `manuscript/gen/` | Script that generates every table and figure of the paper from this repository |
 | `docs/` | `RESULTS_P3.md`, `RESULTS_P3_R2.md`, `K1_REPORT.md`, `OBSERVATIONS.md` (development observations O1 and O2), `o1_repro.py` |

@@ -641,6 +641,37 @@ def fig_seconds(ex, dn):
     plt.close(fig)
 
 
+
+# ------------------------------------------------------------------------------------------------ added in v13
+def tab_sensitivity(sv):
+    """Cost-noise sensitivity (posthoc/sensitivity_cost_noise.py), R2 cohorts: share of 50 replicates."""
+    cs = ("C260", "C231")
+    hdr = [r"$\geq$all 2\%", r"$\geq$all 5\%", r"$>$CH", "B", "C"]
+    out = [r"\begin{tabular}{@{}ll" + "rrrrr" * len(cs) + r"@{}}", r"\toprule",
+           " & & " + " & ".join(r"\multicolumn{5}{c}{" + c + "}" for c in cs) + r" \\",
+           " ".join(fr"\cmidrule(l){{{3 + 5 * i}-{7 + 5 * i}}}" for i in range(len(cs))),
+           "Noise & $\\sigma$ & " + " & ".join([" & ".join(hdr)] * len(cs)) + r" \\", r"\midrule"]
+
+    def cells(g, first):
+        gt = min(g[b]["OA_gt_CI"] for b in ("0.02", "0.03", "0.05"))
+        b_share = first["OA_vs_AC"]["share_p_below_0_05"]
+        return [f"{g['0.02']['OA_ge_all_others']:.2f}", f"{g['0.05']['OA_ge_all_others']:.2f}", f"{gt:.2f}",
+                f"{b_share:.2f}", f"{first['claim_C_rule_share']:.2f}"]
+
+    for model, name in (("item", "Item"), ("class", "Class")):
+        for i, sg in enumerate(sv["sigmas"]):
+            key = f"{model}_sigma_{sg:g}"
+            row = [name if i == 0 else "", f"{sg:g}"]
+            for c in cs:
+                r = sv["cohorts"][c][key]
+                row += cells(r["grid"], r["first"])
+            out.append(" & ".join(row) + r" \\")
+        if model == "item":
+            out.append(r"\midrule")
+    out += [r"\bottomrule", r"\end{tabular}"]
+    return "\n".join(out)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True)
@@ -670,6 +701,9 @@ def main() -> int:
     if dn.exists():
         (TAB / "denominator.tex").write_text(tab_denominator(json.loads(dn.read_text())))
         fig_seconds(ex, json.loads(dn.read_text()))
+    sv = repo / "posthoc" / "sensitivity_cost_noise.json"
+    if sv.exists():
+        (TAB / "sensitivity.tex").write_text(tab_sensitivity(json.loads(sv.read_text())))
     fig_effects(ex)
     fig_ablation(ex)
     fig_grid(ex)
