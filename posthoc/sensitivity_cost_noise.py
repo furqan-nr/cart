@@ -57,7 +57,7 @@ def perturb(est: CostTable, model: str, sigma: float, rng: random.Random) -> Cos
 
 
 def score(units, est, full0, tables):
-    """Per budget: events detected and OA's real spend / budget; plus first-detection wins of OA."""
+    """Per budget: events detected and each strategy's real spend / budget; plus first-detection wins of OA."""
     row = {}
     for fr in GRID:
         b = fr * full0
@@ -65,9 +65,9 @@ def score(units, est, full0, tables):
         for s in STRATS:
             sel = ex.VARIANTS[s](units, est, b)
             r[s] = sum(any(d.get(it, False) for it in sel) for _, _, d, _ in tables)
+            sp = [real_spend(sel, real) / b for _, _, _, real in tables]
+            r[f"{s}_spend_mean"], r[f"{s}_spend_max"] = st.mean(sp), max(sp)
             if s == "OA":
-                sp = [real_spend(sel, real) / b for _, _, _, real in tables]
-                r["OA_spend_mean"], r["OA_spend_max"] = st.mean(sp), max(sp)
                 r["OA_lane_open"] = any(k == "determinism" for _, k in sel)
         row[f"{fr:g}"] = r
     fc = {s: [ex.an.first_cost(ex.VARIANTS[s](units, est, math.inf), d, real) for _, _, d, real in tables]
@@ -98,6 +98,12 @@ def summarise(reps):
     reg = ("0.02", "0.05", "0.1")
     claim_c = [all(r[0][g]["OA_spend_mean"] <= 1.25 and r[0][g]["OA_spend_max"] <= 2.0 for g in reg) for r in reps]
     first = {"claim_C_rule_share": sum(claim_c) / len(claim_c)}
+    # claim C's rule applied to every strategy, and each strategy's mean spend / budget at the registered budgets
+    first["claim_C_rule_share_by_strategy"] = {
+        s: sum(all(r[0][g][f"{s}_spend_mean"] <= 1.25 and r[0][g][f"{s}_spend_max"] <= 2.0 for g in reg)
+               for r in reps) / len(reps) for s in STRATS}
+    first["spend_mean_by_strategy"] = {
+        s: {g: st.mean(r[0][g][f"{s}_spend_mean"] for r in reps) for g in reg} for s in STRATS}
     for o in ("AC", "CI"):
         ws = [r[1][f"OA_vs_{o}"] for r in reps]
         first[f"OA_vs_{o}"] = dict(wins_median=st.median(w["wins"] for w in ws),

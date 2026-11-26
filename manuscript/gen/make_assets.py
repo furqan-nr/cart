@@ -672,6 +672,30 @@ def tab_sensitivity(sv):
     return "\n".join(out)
 
 
+
+def tab_sensitivity_spend(sv):
+    """Claim C's rule applied to every strategy under cost noise, R2 cohorts: share of 50 replicates."""
+    cs = ("C260", "C231")
+    strats = ("OA", "CI", "AC", "AC_costaware", "OO")
+    out = [r"\begin{tabular}{@{}ll" + "rrrrr" * len(cs) + r"@{}}", r"\toprule",
+           " & & " + " & ".join(r"\multicolumn{5}{c}{" + c + "}" for c in cs) + r" \\",
+           " ".join(fr"\cmidrule(l){{{3 + 5 * i}-{7 + 5 * i}}}" for i in range(len(cs))),
+           "Noise & $\\sigma$ & " + " & ".join([" & ".join(EXPL_NAMES[x] for x in strats)] * len(cs)) + r" \\",
+           r"\midrule"]
+    for model, name in (("item", "Item"), ("class", "Class")):
+        for i, sg in enumerate(sv["sigmas"]):
+            key = f"{model}_sigma_{sg:g}"
+            row = [name if i == 0 else "", f"{sg:g}"]
+            for c in cs:
+                sh = sv["cohorts"][c][key]["first"]["claim_C_rule_share_by_strategy"]
+                row += [f"{sh[x]:.2f}" for x in strats]
+            out.append(" & ".join(row) + r" \\")
+        if model == "item":
+            out.append(r"\midrule")
+    out += [r"\bottomrule", r"\end{tabular}"]
+    return "\n".join(out)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True)
@@ -704,6 +728,7 @@ def main() -> int:
     sv = repo / "posthoc" / "sensitivity_cost_noise.json"
     if sv.exists():
         (TAB / "sensitivity.tex").write_text(tab_sensitivity(json.loads(sv.read_text())))
+        (TAB / "sensitivity_spend.tex").write_text(tab_sensitivity_spend(json.loads(sv.read_text())))
     fig_effects(ex)
     fig_ablation(ex)
     fig_grid(ex)
