@@ -38,7 +38,7 @@ from obsaware.selection import CostTable, real_spend  # noqa: E402
 GRID = (0.005, 0.0075, 0.01, 0.015, 0.02, 0.03, 0.05, 0.075, 0.10)
 SIGMAS = (0.1, 0.2, 0.3, 0.5)
 REPS = 50
-STRATS = ("OA", "CI", "AC", "AC_costaware", "OO")
+STRATS = ("OA", "CI", "AC", "AC_costaware", "OO", "CI_lane_first")
 CLASSES = ("compile", "output", "quality", "probe", "contract", "determinism", "lane")
 
 
@@ -87,7 +87,12 @@ def summarise(reps):
         rows = [r[0][k] for r in reps]
         d = {s: dict(mean=st.mean(x[s] for x in rows), min=min(x[s] for x in rows), max=max(x[s] for x in rows))
              for s in STRATS}
-        d["OA_ge_all_others"] = sum(all(x["OA"] >= x[s] for s in STRATS if s != "OA") for x in rows) / len(rows)
+        base = ("CI", "AC", "AC_costaware", "OO")          # comparators of the original analysis
+        d["OA_ge_all_others"] = sum(all(x["OA"] >= x[s] for s in base) for x in rows) / len(rows)
+        # win / tie / loss counts (out of the replicates) against cheapest items and lane-first cheapest items
+        for o in ("CI", "CI_lane_first"):
+            d[f"OA_vs_{o}_wtl"] = [sum(x["OA"] > x[o] for x in rows), sum(x["OA"] == x[o] for x in rows),
+                                   sum(x["OA"] < x[o] for x in rows)]
         d["OA_gt_CI"] = sum(x["OA"] > x["CI"] for x in rows) / len(rows)
         d["OA_lt_CI"] = sum(x["OA"] < x["CI"] for x in rows) / len(rows)
         d["OA_lane_open"] = sum(x["OA_lane_open"] for x in rows) / len(rows)

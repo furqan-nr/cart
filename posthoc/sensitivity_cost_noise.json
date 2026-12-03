@@ -38,7 +38,10 @@
       "AC_costaware_spend_max": 1.6326736878487798,
       "OO": 9,
       "OO_spend_mean": 1.0384618861972237,
-      "OO_spend_max": 1.0559910490709055
+      "OO_spend_max": 1.0559910490709055,
+      "CI_lane_first": 6,
+      "CI_lane_first_spend_mean": 1.3661699814313724,
+      "CI_lane_first_spend_max": 1.6314294583138194
      },
      "0.0075": {
       "OA": 13,
@@ -56,7 +59,10 @@
       "AC_costaware_spend_max": 1.4477339076272335,
       "OO": 9,
       "OO_spend_mean": 0.9849645687677018,
-      "OO_spend_max": 1.0003976450103507
+      "OO_spend_max": 1.0003976450103507,
+      "CI_lane_first": 14,
+      "CI_lane_first_spend_mean": 1.267166985383514,
+      "CI_lane_first_spend_max": 1.452020081358837
      },
      "0.01": {
       "OA": 15,
@@ -74,7 +80,10 @@
       "AC_costaware_spend_max": 1.3525832374016693,
       "OO": 9,
       "OO_spend_mean": 0.9688192814735992,
-      "OO_spend_max": 0.9919334022647845
+      "OO_spend_max": 0.9919334022647845,
+      "CI_lane_first": 15,
+      "CI_lane_first_spend_mean": 1.2220536335931866,
+      "CI_lane_first_spend_max": 1.3529331778741789
      },
      "0.015": {
       "OA": 18,
@@ -92,7 +101,10 @@
       "AC_costaware_spend_max": 1.2568322723760719,
       "OO": 9,
       "OO_spend_mean": 1.0116204996527869,
-      "OO_spend_max": 1.0278218085537396
+      "OO_spend_max": 1.0278218085537396,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.1530205523145376,
+      "CI_lane_first_spend_max": 1.2452275078413695
      },
      "0.02": {
       "OA": 18,
@@ -110,7 +122,10 @@
       "AC_costaware_spend_max": 1.21085741728492,
       "OO": 9,
       "OO_spend_mean": 0.9883519892842341,
-      "OO_spend_max": 1.0050371877379023
+      "OO_spend_max": 1.0050371877379023,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.1361177612337034,
+      "CI_lane_first_spend_max": 1.2072652595568745
      },
      "0.03": {
       "OA": 18,
@@ -128,7 +143,10 @@
       "AC_costaware_spend_max": 1.1876841448330433,
       "OO": 9,
       "OO_spend_mean": 0.9605670881355373,
-      "OO_spend_max": 0.9735988516111265
+      "OO_spend_max": 0.9735988516111265,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0869966600527792,
+      "CI_lane_first_spend_max": 1.1481490460228343
      },
      "0.05": {
       "OA": 18,
@@ -146,7 +164,10 @@
       "AC_costaware_spend_max": 1.1514710735587397,
       "OO": 10,
       "OO_spend_mean": 1.0750110679271563,
-      "OO_spend_max": 1.082165372434917
+      "OO_spend_max": 1.082165372434917,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0580831449944128,
+      "CI_lane_first_spend_max": 1.1199190924453353
      },
      "0.075": {
       "OA": 18,
@@ -164,7 +185,10 @@
       "AC_costaware_spend_max": 1.1376806602792728,
       "OO": 10,
       "OO_spend_mean": 0.981931131579198,
-      "OO_spend_max": 0.9867888185367082
+      "OO_spend_max": 0.9867888185367082,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0630887774096731,
+      "CI_lane_first_spend_max": 1.1092770924185777
      },
      "0.1": {
       "OA": 18,
@@ -182,7 +206,10 @@
       "AC_costaware_spend_max": 1.145010681767935,
       "OO": 10,
       "OO_spend_mean": 0.7364483486843983,
-      "OO_spend_max": 0.740091613902531
+      "OO_spend_max": 0.740091613902531,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0658958040116941,
+      "CI_lane_first_spend_max": 1.1175616458177515
      }
     },
     "first": {
@@ -227,7 +254,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 11.46,
+       "min": 1,
+       "max": 16
+      },
       "OA_ge_all_others": 0.7,
+      "OA_vs_CI_wtl": [
+       0,
+       35,
+       15
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       22,
+       26,
+       2
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.3,
       "OA_lane_open": 0.3,
@@ -263,7 +305,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.66,
+       "min": 13,
+       "max": 15
+      },
       "OA_ge_all_others": 0.0,
+      "OA_vs_CI_wtl": [
+       0,
+       0,
+       50
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       16,
+       26,
+       8
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 1.0,
       "OA_lane_open": 1.0,
@@ -299,7 +356,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.94,
+       "min": 14,
+       "max": 15
+      },
       "OA_ge_all_others": 0.0,
+      "OA_vs_CI_wtl": [
+       0,
+       0,
+       50
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 1.0,
       "OA_lane_open": 1.0,
@@ -335,7 +407,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -371,7 +458,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -407,7 +509,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -443,7 +560,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -479,7 +611,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -515,7 +662,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -533,7 +695,8 @@
       "CI": 1.0,
       "AC": 1.0,
       "AC_costaware": 1.0,
-      "OO": 1.0
+      "OO": 1.0,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -560,6 +723,11 @@
        "0.02": 0.9996065531874356,
        "0.05": 0.9677462938961926,
        "0.1": 0.8151731008291575
+      },
+      "CI_lane_first": {
+       "0.02": 1.130595125827231,
+       "0.05": 1.07240657212795,
+       "0.1": 1.0407686352596073
       }
      },
      "OA_vs_AC": {
@@ -604,7 +772,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.28,
+       "min": 5,
+       "max": 16
+      },
       "OA_ge_all_others": 0.66,
+      "OA_vs_CI_wtl": [
+       0,
+       33,
+       17
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       21,
+       28,
+       1
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.34,
       "OA_lane_open": 0.34,
@@ -640,7 +823,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.82,
+       "min": 12,
+       "max": 16
+      },
       "OA_ge_all_others": 0.04,
+      "OA_vs_CI_wtl": [
+       0,
+       2,
+       48
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       10,
+       34,
+       6
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.96,
       "OA_lane_open": 0.96,
@@ -676,7 +874,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.1,
+       "min": 13,
+       "max": 18
+      },
       "OA_ge_all_others": 0.22,
+      "OA_vs_CI_wtl": [
+       7,
+       4,
+       39
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       2,
+       48,
+       0
+      ],
       "OA_gt_CI": 0.14,
       "OA_lt_CI": 0.78,
       "OA_lane_open": 1.0,
@@ -712,7 +925,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -748,7 +976,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -784,7 +1027,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -820,7 +1078,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       49,
+       1,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.98,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -856,7 +1129,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -892,7 +1180,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -910,7 +1213,8 @@
       "CI": 1.0,
       "AC": 0.96,
       "AC_costaware": 0.98,
-      "OO": 1.0
+      "OO": 1.0,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -937,6 +1241,11 @@
        "0.02": 1.0182101617270738,
        "0.05": 0.9923129790038069,
        "0.1": 0.823870881093429
+      },
+      "CI_lane_first": {
+       "0.02": 1.1287119286464387,
+       "0.05": 1.0726249641163788,
+       "0.1": 1.0508539724276422
       }
      },
      "OA_vs_AC": {
@@ -981,7 +1290,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.38,
+       "min": 4,
+       "max": 16
+      },
       "OA_ge_all_others": 0.66,
+      "OA_vs_CI_wtl": [
+       0,
+       33,
+       17
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       14,
+       36,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.34,
       "OA_lane_open": 0.34,
@@ -1017,7 +1341,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.62,
+       "min": 8,
+       "max": 16
+      },
       "OA_ge_all_others": 0.1,
+      "OA_vs_CI_wtl": [
+       0,
+       5,
+       45
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       14,
+       34,
+       2
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.9,
       "OA_lane_open": 0.92,
@@ -1053,7 +1392,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.66,
+       "min": 12,
+       "max": 18
+      },
       "OA_ge_all_others": 0.46,
+      "OA_vs_CI_wtl": [
+       21,
+       2,
+       27
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       1,
+       48,
+       1
+      ],
       "OA_gt_CI": 0.42,
       "OA_lt_CI": 0.54,
       "OA_lane_open": 1.0,
@@ -1089,7 +1443,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.94,
+       "min": 16,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       49,
+       1,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.98,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1125,7 +1494,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1161,7 +1545,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1197,7 +1596,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1233,7 +1647,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1269,7 +1698,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1287,7 +1731,8 @@
       "CI": 1.0,
       "AC": 0.98,
       "AC_costaware": 0.96,
-      "OO": 1.0
+      "OO": 1.0,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -1314,6 +1759,11 @@
        "0.02": 1.0139758695336876,
        "0.05": 0.9359154435408613,
        "0.1": 0.8860173720568273
+      },
+      "CI_lane_first": {
+       "0.02": 1.119342209293581,
+       "0.05": 1.0782413302330598,
+       "0.1": 1.0364929542231722
       }
      },
      "OA_vs_AC": {
@@ -1358,7 +1808,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.46,
+       "min": 5,
+       "max": 16
+      },
       "OA_ge_all_others": 0.56,
+      "OA_vs_CI_wtl": [
+       0,
+       28,
+       22
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       14,
+       32,
+       4
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.44,
       "OA_lane_open": 0.46,
@@ -1394,7 +1859,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.3,
+       "min": 9,
+       "max": 17
+      },
       "OA_ge_all_others": 0.36,
+      "OA_vs_CI_wtl": [
+       8,
+       10,
+       32
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       10,
+       39,
+       1
+      ],
       "OA_gt_CI": 0.16,
       "OA_lt_CI": 0.64,
       "OA_lane_open": 0.84,
@@ -1430,7 +1910,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.84,
+       "min": 12,
+       "max": 18
+      },
       "OA_ge_all_others": 0.62,
+      "OA_vs_CI_wtl": [
+       23,
+       9,
+       18
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       4,
+       46,
+       0
+      ],
       "OA_gt_CI": 0.46,
       "OA_lt_CI": 0.36,
       "OA_lane_open": 0.96,
@@ -1466,7 +1961,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.7,
+       "min": 14,
+       "max": 18
+      },
       "OA_ge_all_others": 0.96,
+      "OA_vs_CI_wtl": [
+       48,
+       0,
+       2
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.96,
       "OA_lt_CI": 0.04,
       "OA_lane_open": 1.0,
@@ -1502,7 +2012,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1538,7 +2063,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1574,7 +2114,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       46,
+       4,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.92,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1610,7 +2165,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       3,
+       47,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.06,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1646,7 +2216,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1664,7 +2249,8 @@
       "CI": 0.92,
       "AC": 0.88,
       "AC_costaware": 0.9,
-      "OO": 0.86
+      "OO": 0.86,
+      "CI_lane_first": 0.8
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -1691,6 +2277,11 @@
        "0.02": 1.0292337277116022,
        "0.05": 0.9030519985770005,
        "0.1": 0.9618106434973617
+      },
+      "CI_lane_first": {
+       "0.02": 1.1256721528110796,
+       "0.05": 1.1015088595011617,
+       "0.1": 1.0386842801804768
       }
      },
      "OA_vs_AC": {
@@ -1735,7 +2326,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 11.84,
+       "min": 6,
+       "max": 16
+      },
       "OA_ge_all_others": 0.72,
+      "OA_vs_CI_wtl": [
+       0,
+       37,
+       13
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       18,
+       31,
+       1
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.26,
       "OA_lane_open": 0.26,
@@ -1771,7 +2377,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.56,
+       "min": 12,
+       "max": 15
+      },
       "OA_ge_all_others": 0.0,
+      "OA_vs_CI_wtl": [
+       0,
+       0,
+       50
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       42,
+       8
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 1.0,
       "OA_lane_open": 1.0,
@@ -1807,7 +2428,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15,
+       "min": 15,
+       "max": 15
+      },
       "OA_ge_all_others": 0.0,
+      "OA_vs_CI_wtl": [
+       0,
+       0,
+       50
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 1.0,
       "OA_lane_open": 1.0,
@@ -1843,7 +2479,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1879,7 +2530,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1915,7 +2581,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1951,7 +2632,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -1987,7 +2683,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2023,7 +2734,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2041,7 +2767,8 @@
       "CI": 1.0,
       "AC": 0.98,
       "AC_costaware": 1.0,
-      "OO": 1.0
+      "OO": 1.0,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -2068,6 +2795,11 @@
        "0.02": 1.024282841211002,
        "0.05": 0.9215945043917263,
        "0.1": 0.7893863907819683
+      },
+      "CI_lane_first": {
+       "0.02": 1.13465100915173,
+       "0.05": 1.0717486558290368,
+       "0.1": 1.0464435515179735
       }
      },
      "OA_vs_AC": {
@@ -2112,7 +2844,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.9,
+       "min": 6,
+       "max": 16
+      },
       "OA_ge_all_others": 0.44,
+      "OA_vs_CI_wtl": [
+       0,
+       26,
+       24
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       6,
+       39,
+       5
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.48,
       "OA_lane_open": 0.48,
@@ -2148,7 +2895,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.36,
+       "min": 6,
+       "max": 16
+      },
       "OA_ge_all_others": 0.06,
+      "OA_vs_CI_wtl": [
+       0,
+       3,
+       47
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       3,
+       38,
+       9
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.94,
       "OA_lane_open": 0.94,
@@ -2184,7 +2946,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.1,
+       "min": 13,
+       "max": 18
+      },
       "OA_ge_all_others": 0.22,
+      "OA_vs_CI_wtl": [
+       8,
+       3,
+       39
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.16,
       "OA_lt_CI": 0.78,
       "OA_lane_open": 1.0,
@@ -2220,7 +2997,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.9,
+       "min": 15,
+       "max": 18
+      },
       "OA_ge_all_others": 0.98,
+      "OA_vs_CI_wtl": [
+       49,
+       0,
+       1
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.98,
       "OA_lt_CI": 0.02,
       "OA_lane_open": 1.0,
@@ -2256,7 +3048,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2292,7 +3099,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2328,7 +3150,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       48,
+       2,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.96,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2364,7 +3201,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       3,
+       47,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.06,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2400,7 +3252,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2418,7 +3285,8 @@
       "CI": 0.78,
       "AC": 0.74,
       "AC_costaware": 0.76,
-      "OO": 0.88
+      "OO": 0.88,
+      "CI_lane_first": 0.82
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -2445,6 +3313,11 @@
        "0.02": 1.0449889381423578,
        "0.05": 0.927648014223304,
        "0.1": 0.9305545030421546
+      },
+      "CI_lane_first": {
+       "0.02": 1.1446938189974982,
+       "0.05": 1.0968278892433898,
+       "0.1": 1.066599126604594
       }
      },
      "OA_vs_AC": {
@@ -2489,7 +3362,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.86,
+       "min": 6,
+       "max": 16
+      },
       "OA_ge_all_others": 0.48,
+      "OA_vs_CI_wtl": [
+       0,
+       28,
+       22
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       8,
+       35,
+       7
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.44,
       "OA_lane_open": 0.44,
@@ -2525,7 +3413,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.58,
+       "min": 7,
+       "max": 17
+      },
       "OA_ge_all_others": 0.16,
+      "OA_vs_CI_wtl": [
+       1,
+       7,
+       42
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       2,
+       40,
+       8
+      ],
       "OA_gt_CI": 0.02,
       "OA_lt_CI": 0.84,
       "OA_lane_open": 0.92,
@@ -2561,7 +3464,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.22,
+       "min": 12,
+       "max": 18
+      },
       "OA_ge_all_others": 0.34,
+      "OA_vs_CI_wtl": [
+       11,
+       6,
+       33
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       48,
+       2
+      ],
       "OA_gt_CI": 0.22,
       "OA_lt_CI": 0.66,
       "OA_lane_open": 1.0,
@@ -2597,7 +3515,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.8,
+       "min": 16,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       46,
+       4,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.92,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2633,7 +3566,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2669,7 +3617,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2705,7 +3668,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       46,
+       4,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.92,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2741,7 +3719,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       2,
+       48,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.04,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2777,7 +3770,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -2795,7 +3803,8 @@
       "CI": 0.74,
       "AC": 0.64,
       "AC_costaware": 0.74,
-      "OO": 0.72
+      "OO": 0.72,
+      "CI_lane_first": 0.74
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -2822,6 +3831,11 @@
        "0.02": 1.0823840754493546,
        "0.05": 0.9354814407794289,
        "0.1": 0.9173488708546836
+      },
+      "CI_lane_first": {
+       "0.02": 1.147943094774021,
+       "0.05": 1.1053165835194914,
+       "0.1": 1.0640779678099348
       }
      },
      "OA_vs_AC": {
@@ -2866,7 +3880,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.2,
+       "min": 5,
+       "max": 16
+      },
       "OA_ge_all_others": 0.4,
+      "OA_vs_CI_wtl": [
+       0,
+       29,
+       21
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       2,
+       45,
+       3
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.42,
       "OA_lane_open": 0.5,
@@ -2902,7 +3931,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.48,
+       "min": 8,
+       "max": 17
+      },
       "OA_ge_all_others": 0.46,
+      "OA_vs_CI_wtl": [
+       5,
+       19,
+       26
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       2,
+       46,
+       2
+      ],
       "OA_gt_CI": 0.1,
       "OA_lt_CI": 0.52,
       "OA_lane_open": 0.7,
@@ -2938,7 +3982,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.18,
+       "min": 6,
+       "max": 18
+      },
       "OA_ge_all_others": 0.62,
+      "OA_vs_CI_wtl": [
+       19,
+       12,
+       19
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       3,
+       45,
+       2
+      ],
       "OA_gt_CI": 0.38,
       "OA_lt_CI": 0.38,
       "OA_lane_open": 0.86,
@@ -2974,7 +4033,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.76,
+       "min": 12,
+       "max": 18
+      },
       "OA_ge_all_others": 0.76,
+      "OA_vs_CI_wtl": [
+       34,
+       5,
+       11
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.68,
       "OA_lt_CI": 0.22,
       "OA_lane_open": 1.0,
@@ -3010,7 +4084,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.72,
+       "min": 15,
+       "max": 18
+      },
       "OA_ge_all_others": 0.94,
+      "OA_vs_CI_wtl": [
+       46,
+       1,
+       3
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.92,
       "OA_lt_CI": 0.06,
       "OA_lane_open": 1.0,
@@ -3046,7 +4135,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 17.98,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       48,
+       2,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.96,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3082,7 +4186,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       32,
+       18,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.64,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3118,7 +4237,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       11,
+       39,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.22,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3154,7 +4288,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       2,
+       48,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.04,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3172,7 +4321,8 @@
       "CI": 0.6,
       "AC": 0.54,
       "AC_costaware": 0.64,
-      "OO": 0.68
+      "OO": 0.68,
+      "CI_lane_first": 0.62
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -3199,6 +4349,11 @@
        "0.02": 0.9803353166290406,
        "0.05": 0.8378405754781307,
        "0.1": 0.8466508660787657
+      },
+      "CI_lane_first": {
+       "0.02": 1.1446060651840078,
+       "0.05": 1.1304698521422363,
+       "0.1": 1.0411250845804367
       }
      },
      "OA_vs_AC": {
@@ -3235,7 +4390,10 @@
       "AC_costaware_spend_max": 1.6126010566386342,
       "OO": 8,
       "OO_spend_mean": 1.0371797383681893,
-      "OO_spend_max": 1.049997500733905
+      "OO_spend_max": 1.049997500733905,
+      "CI_lane_first": 12,
+      "CI_lane_first_spend_mean": 1.3793241742393931,
+      "CI_lane_first_spend_max": 1.6291515688105485
      },
      "0.0075": {
       "OA": 13,
@@ -3253,7 +4411,10 @@
       "AC_costaware_spend_max": 1.4416437487605405,
       "OO": 9,
       "OO_spend_mean": 1.0377160247813064,
-      "OO_spend_max": 1.046027447426723
+      "OO_spend_max": 1.046027447426723,
+      "CI_lane_first": 13,
+      "CI_lane_first_spend_mean": 1.2647002261202012,
+      "CI_lane_first_spend_max": 1.4313146730574873
      },
      "0.01": {
       "OA": 15,
@@ -3271,7 +4432,10 @@
       "AC_costaware_spend_max": 1.3478763777805385,
       "OO": 9,
       "OO_spend_mean": 0.9917156212716396,
-      "OO_spend_max": 0.9980901155107413
+      "OO_spend_max": 0.9980901155107413,
+      "CI_lane_first": 15,
+      "CI_lane_first_spend_mean": 1.2013024297731318,
+      "CI_lane_first_spend_max": 1.3314505046769234
      },
      "0.015": {
       "OA": 16,
@@ -3289,7 +4453,10 @@
       "AC_costaware_spend_max": 1.256017448777635,
       "OO": 9,
       "OO_spend_mean": 1.0492029230698325,
-      "OO_spend_max": 1.0620298404504787
+      "OO_spend_max": 1.0620298404504787,
+      "CI_lane_first": 16,
+      "CI_lane_first_spend_mean": 1.151023053832615,
+      "CI_lane_first_spend_max": 1.2417851128570074
      },
      "0.02": {
       "OA": 18,
@@ -3307,7 +4474,10 @@
       "AC_costaware_spend_max": 1.203411352387631,
       "OO": 9,
       "OO_spend_mean": 1.013092671731637,
-      "OO_spend_max": 1.0233598238960766
+      "OO_spend_max": 1.0233598238960766,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.130545244380201,
+      "CI_lane_first_spend_max": 1.202647503395899
      },
      "0.03": {
       "OA": 18,
@@ -3325,7 +4495,10 @@
       "AC_costaware_spend_max": 1.1640556840229737,
       "OO": 9,
       "OO_spend_mean": 0.9602260107361936,
-      "OO_spend_max": 0.9720683795808944
+      "OO_spend_max": 0.9720683795808944,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0833949112445667,
+      "CI_lane_first_spend_max": 1.1376333837056876
      },
      "0.05": {
       "OA": 18,
@@ -3343,7 +4516,10 @@
       "AC_costaware_spend_max": 1.1296082634114966,
       "OO": 9,
       "OO_spend_mean": 1.0254128823410842,
-      "OO_spend_max": 1.0342000469440398
+      "OO_spend_max": 1.0342000469440398,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0705938558133945,
+      "CI_lane_first_spend_max": 1.1217345120465578
      },
      "0.075": {
       "OA": 18,
@@ -3361,7 +4537,10 @@
       "AC_costaware_spend_max": 1.1197677181021242,
       "OO": 10,
       "OO_spend_mean": 0.930564827062394,
-      "OO_spend_max": 0.9369553331390982
+      "OO_spend_max": 0.9369553331390982,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.052733561040453,
+      "CI_lane_first_spend_max": 1.10443213896704
      },
      "0.1": {
       "OA": 18,
@@ -3379,7 +4558,10 @@
       "AC_costaware_spend_max": 1.1282923963497513,
       "OO": 10,
       "OO_spend_mean": 0.8825314405589171,
-      "OO_spend_max": 0.8875547462310197
+      "OO_spend_max": 0.8875547462310197,
+      "CI_lane_first": 18,
+      "CI_lane_first_spend_mean": 1.0243505401830941,
+      "CI_lane_first_spend_max": 1.067360549351571
      }
     },
     "first": {
@@ -3424,7 +4606,22 @@
        "min": 8,
        "max": 8
       },
+      "CI_lane_first": {
+       "mean": 10.8,
+       "min": 1,
+       "max": 14
+      },
       "OA_ge_all_others": 0.2,
+      "OA_vs_CI_wtl": [
+       0,
+       10,
+       40
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       13,
+       29,
+       8
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.8,
       "OA_lane_open": 0.8,
@@ -3460,7 +4657,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.86,
+       "min": 12,
+       "max": 13
+      },
       "OA_ge_all_others": 0.0,
+      "OA_vs_CI_wtl": [
+       0,
+       0,
+       50
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 1.0,
       "OA_lane_open": 1.0,
@@ -3496,7 +4708,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.6,
+       "min": 13,
+       "max": 15
+      },
       "OA_ge_all_others": 0.78,
+      "OA_vs_CI_wtl": [
+       0,
+       39,
+       11
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.22,
       "OA_lane_open": 1.0,
@@ -3532,7 +4759,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.2,
+       "min": 16,
+       "max": 17
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       10,
+       40,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.2,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3568,7 +4810,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.84,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3604,7 +4861,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3640,7 +4912,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3676,7 +4963,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       9,
+       41,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.18,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3712,7 +5014,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3730,7 +5047,8 @@
       "CI": 1.0,
       "AC": 1.0,
       "AC_costaware": 1.0,
-      "OO": 1.0
+      "OO": 1.0,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -3757,6 +5075,11 @@
        "0.02": 1.0189777579226722,
        "0.05": 1.0071759196651713,
        "0.1": 0.8825314405589171
+      },
+      "CI_lane_first": {
+       "0.02": 1.1090303918144018,
+       "0.05": 1.060053693667315,
+       "0.1": 1.027409604358539
       }
      },
      "OA_vs_AC": {
@@ -3801,7 +5124,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 11.68,
+       "min": 6,
+       "max": 14
+      },
       "OA_ge_all_others": 0.18,
+      "OA_vs_CI_wtl": [
+       0,
+       11,
+       39
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       6,
+       39,
+       5
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.78,
       "OA_lane_open": 0.78,
@@ -3837,7 +5175,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.84,
+       "min": 12,
+       "max": 15
+      },
       "OA_ge_all_others": 0.02,
+      "OA_vs_CI_wtl": [
+       1,
+       0,
+       49
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       48,
+       2
+      ],
       "OA_gt_CI": 0.02,
       "OA_lt_CI": 0.98,
       "OA_lane_open": 1.0,
@@ -3873,7 +5226,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.8,
+       "min": 13,
+       "max": 16
+      },
       "OA_ge_all_others": 0.46,
+      "OA_vs_CI_wtl": [
+       7,
+       18,
+       25
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.14,
       "OA_lt_CI": 0.5,
       "OA_lane_open": 1.0,
@@ -3909,7 +5277,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.5,
+       "min": 15,
+       "max": 18
+      },
       "OA_ge_all_others": 0.98,
+      "OA_vs_CI_wtl": [
+       25,
+       24,
+       1
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.5,
       "OA_lt_CI": 0.02,
       "OA_lane_open": 1.0,
@@ -3945,7 +5328,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.82,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -3981,7 +5379,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4017,7 +5430,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4053,7 +5481,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       11,
+       39,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.22,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4089,7 +5532,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4107,7 +5565,8 @@
       "CI": 1.0,
       "AC": 0.98,
       "AC_costaware": 1.0,
-      "OO": 0.98
+      "OO": 0.98,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -4134,6 +5593,11 @@
        "0.02": 1.026030935143078,
        "0.05": 0.9958997855766284,
        "0.1": 0.8904072497180202
+      },
+      "CI_lane_first": {
+       "0.02": 1.119426886370594,
+       "0.05": 1.0734780594177766,
+       "0.1": 1.0452475970285648
       }
      },
      "OA_vs_AC": {
@@ -4178,7 +5642,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.24,
+       "min": 6,
+       "max": 14
+      },
       "OA_ge_all_others": 0.18,
+      "OA_vs_CI_wtl": [
+       0,
+       11,
+       39
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       1,
+       47,
+       2
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.78,
       "OA_lane_open": 0.8,
@@ -4214,7 +5693,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.2,
+       "min": 5,
+       "max": 16
+      },
       "OA_ge_all_others": 0.26,
+      "OA_vs_CI_wtl": [
+       3,
+       10,
+       37
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       1,
+       49,
+       0
+      ],
       "OA_gt_CI": 0.06,
       "OA_lt_CI": 0.74,
       "OA_lane_open": 0.96,
@@ -4250,7 +5744,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 15.04,
+       "min": 13,
+       "max": 17
+      },
       "OA_ge_all_others": 0.52,
+      "OA_vs_CI_wtl": [
+       8,
+       18,
+       24
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.16,
       "OA_lt_CI": 0.48,
       "OA_lane_open": 1.0,
@@ -4286,7 +5795,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.82,
+       "min": 16,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       33,
+       17,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.66,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4322,7 +5846,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.8,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4358,7 +5897,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4394,7 +5948,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       42,
+       8,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.84,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4430,7 +5999,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       14,
+       36,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.28,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4466,7 +6050,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4484,7 +6083,8 @@
       "CI": 1.0,
       "AC": 0.92,
       "AC_costaware": 0.94,
-      "OO": 0.96
+      "OO": 0.96,
+      "CI_lane_first": 0.94
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -4511,6 +6111,11 @@
        "0.02": 1.027485351026615,
        "0.05": 0.9556468577565468,
        "0.1": 0.8960554868045016
+      },
+      "CI_lane_first": {
+       "0.02": 1.134926119992331,
+       "0.05": 1.0938751242421767,
+       "0.1": 1.0363884252504383
       }
      },
      "OA_vs_AC": {
@@ -4555,7 +6160,22 @@
        "min": 7,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.76,
+       "min": 4,
+       "max": 15
+      },
       "OA_ge_all_others": 0.44,
+      "OA_vs_CI_wtl": [
+       0,
+       24,
+       26
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       3,
+       44,
+       3
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.52,
       "OA_lane_open": 0.58,
@@ -4591,7 +6211,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.88,
+       "min": 11,
+       "max": 16
+      },
       "OA_ge_all_others": 0.4,
+      "OA_vs_CI_wtl": [
+       4,
+       17,
+       29
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.08,
       "OA_lt_CI": 0.58,
       "OA_lane_open": 0.88,
@@ -4627,7 +6262,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.9,
+       "min": 11,
+       "max": 17
+      },
       "OA_ge_all_others": 0.46,
+      "OA_vs_CI_wtl": [
+       9,
+       15,
+       26
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       1,
+       49,
+       0
+      ],
       "OA_gt_CI": 0.18,
       "OA_lt_CI": 0.52,
       "OA_lane_open": 1.0,
@@ -4663,7 +6313,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.94,
+       "min": 15,
+       "max": 18
+      },
       "OA_ge_all_others": 0.98,
+      "OA_vs_CI_wtl": [
+       37,
+       12,
+       1
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.74,
       "OA_lt_CI": 0.02,
       "OA_lane_open": 1.0,
@@ -4699,7 +6364,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.8,
+       "min": 16,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       48,
+       2,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.96,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4735,7 +6415,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       49,
+       1,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.98,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4771,7 +6466,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       40,
+       10,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.8,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4807,7 +6517,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       15,
+       35,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.3,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4843,7 +6568,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       1,
+       49,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.02,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -4861,7 +6601,8 @@
       "CI": 0.88,
       "AC": 0.88,
       "AC_costaware": 0.94,
-      "OO": 0.86
+      "OO": 0.86,
+      "CI_lane_first": 0.86
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -4888,6 +6629,11 @@
        "0.02": 1.0626659323542853,
        "0.05": 0.9574471187840108,
        "0.1": 0.9298762417294051
+      },
+      "CI_lane_first": {
+       "0.02": 1.1307101857182231,
+       "0.05": 1.1267207777504067,
+       "0.1": 1.0663235711576435
       }
      },
      "OA_vs_AC": {
@@ -4932,7 +6678,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 11.38,
+       "min": 7,
+       "max": 12
+      },
       "OA_ge_all_others": 0.02,
+      "OA_vs_CI_wtl": [
+       0,
+       1,
+       49
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       8,
+       36,
+       6
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.98,
       "OA_lane_open": 0.98,
@@ -4968,7 +6729,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.94,
+       "min": 12,
+       "max": 13
+      },
       "OA_ge_all_others": 0.0,
+      "OA_vs_CI_wtl": [
+       0,
+       0,
+       50
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 1.0,
       "OA_lane_open": 1.0,
@@ -5004,7 +6780,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.66,
+       "min": 13,
+       "max": 16
+      },
       "OA_ge_all_others": 0.62,
+      "OA_vs_CI_wtl": [
+       0,
+       31,
+       19
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.38,
       "OA_lane_open": 1.0,
@@ -5040,7 +6831,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.26,
+       "min": 16,
+       "max": 17
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       13,
+       37,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.26,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5076,7 +6882,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.8,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5112,7 +6933,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5148,7 +6984,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5184,7 +7035,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       7,
+       43,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.14,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5220,7 +7086,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5238,7 +7119,8 @@
       "CI": 1.0,
       "AC": 0.92,
       "AC_costaware": 0.98,
-      "OO": 0.98
+      "OO": 0.98,
+      "CI_lane_first": 1.0
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -5265,6 +7147,11 @@
        "0.02": 1.015243359421969,
        "0.05": 0.9815474135822377,
        "0.1": 0.8904072497180202
+      },
+      "CI_lane_first": {
+       "0.02": 1.1250491337198347,
+       "0.05": 1.0675023555326864,
+       "0.1": 1.0415457475226721
       }
      },
      "OA_vs_AC": {
@@ -5309,7 +7196,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.04,
+       "min": 8,
+       "max": 14
+      },
       "OA_ge_all_others": 0.2,
+      "OA_vs_CI_wtl": [
+       1,
+       13,
+       36
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       4,
+       43,
+       3
+      ],
       "OA_gt_CI": 0.02,
       "OA_lt_CI": 0.72,
       "OA_lane_open": 0.8,
@@ -5345,7 +7247,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.8,
+       "min": 12,
+       "max": 15
+      },
       "OA_ge_all_others": 0.02,
+      "OA_vs_CI_wtl": [
+       0,
+       4,
+       46
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.92,
       "OA_lane_open": 1.0,
@@ -5381,7 +7298,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.42,
+       "min": 13,
+       "max": 16
+      },
       "OA_ge_all_others": 0.52,
+      "OA_vs_CI_wtl": [
+       2,
+       24,
+       24
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.04,
       "OA_lt_CI": 0.48,
       "OA_lane_open": 1.0,
@@ -5417,7 +7349,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.3,
+       "min": 15,
+       "max": 17
+      },
       "OA_ge_all_others": 0.92,
+      "OA_vs_CI_wtl": [
+       19,
+       27,
+       4
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.38,
       "OA_lt_CI": 0.08,
       "OA_lane_open": 1.0,
@@ -5453,7 +7400,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.58,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5489,7 +7451,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5525,7 +7502,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5561,7 +7553,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       9,
+       41,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.18,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5597,7 +7604,22 @@
        "min": 10,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       0,
+       50,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5615,7 +7637,8 @@
       "CI": 0.94,
       "AC": 0.8,
       "AC_costaware": 0.86,
-      "OO": 0.9
+      "OO": 0.9,
+      "CI_lane_first": 0.9
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -5642,6 +7665,11 @@
        "0.02": 0.9674053778254771,
        "0.05": 0.9340824202750762,
        "0.1": 0.883969188125324
+      },
+      "CI_lane_first": {
+       "0.02": 1.113392961787347,
+       "0.05": 1.0599321434140279,
+       "0.1": 1.0294281956088474
       }
      },
      "OA_vs_AC": {
@@ -5686,7 +7714,22 @@
        "min": 7,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 11.9,
+       "min": 4,
+       "max": 14
+      },
       "OA_ge_all_others": 0.32,
+      "OA_vs_CI_wtl": [
+       3,
+       21,
+       26
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       5,
+       43,
+       2
+      ],
       "OA_gt_CI": 0.06,
       "OA_lt_CI": 0.52,
       "OA_lane_open": 0.6,
@@ -5722,7 +7765,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.96,
+       "min": 7,
+       "max": 15
+      },
       "OA_ge_all_others": 0.2,
+      "OA_vs_CI_wtl": [
+       1,
+       11,
+       38
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       1,
+       48,
+       1
+      ],
       "OA_gt_CI": 0.02,
       "OA_lt_CI": 0.76,
       "OA_lane_open": 0.94,
@@ -5758,7 +7816,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.96,
+       "min": 12,
+       "max": 16
+      },
       "OA_ge_all_others": 0.28,
+      "OA_vs_CI_wtl": [
+       0,
+       14,
+       36
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       48,
+       2
+      ],
       "OA_gt_CI": 0.0,
       "OA_lt_CI": 0.72,
       "OA_lane_open": 1.0,
@@ -5794,7 +7867,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.28,
+       "min": 13,
+       "max": 18
+      },
       "OA_ge_all_others": 0.88,
+      "OA_vs_CI_wtl": [
+       20,
+       24,
+       6
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.4,
       "OA_lt_CI": 0.12,
       "OA_lane_open": 1.0,
@@ -5830,7 +7918,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.56,
+       "min": 16,
+       "max": 18
+      },
       "OA_ge_all_others": 0.98,
+      "OA_vs_CI_wtl": [
+       47,
+       3,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.94,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5866,7 +7969,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       50,
+       0,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 1.0,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5902,7 +8020,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       46,
+       4,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.92,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5938,7 +8071,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       19,
+       31,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.38,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5974,7 +8122,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       1,
+       49,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.02,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -5992,7 +8155,8 @@
       "CI": 0.72,
       "AC": 0.6,
       "AC_costaware": 0.74,
-      "OO": 0.64
+      "OO": 0.64,
+      "CI_lane_first": 0.7
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -6019,6 +8183,11 @@
        "0.02": 1.0916326200015403,
        "0.05": 1.0172286527630594,
        "0.1": 0.9634567995780201
+      },
+      "CI_lane_first": {
+       "0.02": 1.1389779345364845,
+       "0.05": 1.1190361229923542,
+       "0.1": 1.077777118535123
       }
      },
      "OA_vs_AC": {
@@ -6063,7 +8232,22 @@
        "min": 7,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 12.28,
+       "min": 7,
+       "max": 15
+      },
       "OA_ge_all_others": 0.32,
+      "OA_vs_CI_wtl": [
+       5,
+       24,
+       21
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       6,
+       36,
+       8
+      ],
       "OA_gt_CI": 0.1,
       "OA_lt_CI": 0.42,
       "OA_lane_open": 0.64,
@@ -6099,7 +8283,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 13.54,
+       "min": 12,
+       "max": 16
+      },
       "OA_ge_all_others": 0.34,
+      "OA_vs_CI_wtl": [
+       8,
+       14,
+       28
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.16,
       "OA_lt_CI": 0.56,
       "OA_lane_open": 0.9,
@@ -6135,7 +8334,22 @@
        "min": 8,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 14.22,
+       "min": 6,
+       "max": 17
+      },
       "OA_ge_all_others": 0.46,
+      "OA_vs_CI_wtl": [
+       10,
+       16,
+       24
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       1,
+       49,
+       0
+      ],
       "OA_gt_CI": 0.2,
       "OA_lt_CI": 0.48,
       "OA_lane_open": 0.94,
@@ -6171,7 +8385,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 16.14,
+       "min": 12,
+       "max": 18
+      },
       "OA_ge_all_others": 0.76,
+      "OA_vs_CI_wtl": [
+       28,
+       12,
+       10
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       49,
+       1
+      ],
       "OA_gt_CI": 0.56,
       "OA_lt_CI": 0.2,
       "OA_lane_open": 0.98,
@@ -6207,7 +8436,22 @@
        "min": 9,
        "max": 9
       },
+      "CI_lane_first": {
+       "mean": 17.04,
+       "min": 12,
+       "max": 18
+      },
       "OA_ge_all_others": 0.9,
+      "OA_vs_CI_wtl": [
+       43,
+       4,
+       3
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.86,
       "OA_lt_CI": 0.06,
       "OA_lane_open": 1.0,
@@ -6243,7 +8487,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 17.88,
+       "min": 17,
+       "max": 18
+      },
       "OA_ge_all_others": 0.98,
+      "OA_vs_CI_wtl": [
+       47,
+       3,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.94,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -6279,7 +8538,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       40,
+       10,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.8,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -6315,7 +8589,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       9,
+       41,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.18,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -6351,7 +8640,22 @@
        "min": 9,
        "max": 10
       },
+      "CI_lane_first": {
+       "mean": 18,
+       "min": 18,
+       "max": 18
+      },
       "OA_ge_all_others": 1.0,
+      "OA_vs_CI_wtl": [
+       3,
+       47,
+       0
+      ],
+      "OA_vs_CI_lane_first_wtl": [
+       0,
+       50,
+       0
+      ],
       "OA_gt_CI": 0.06,
       "OA_lt_CI": 0.0,
       "OA_lane_open": 1.0,
@@ -6369,7 +8673,8 @@
       "CI": 0.62,
       "AC": 0.52,
       "AC_costaware": 0.54,
-      "OO": 0.68
+      "OO": 0.68,
+      "CI_lane_first": 0.58
      },
      "spend_mean_by_strategy": {
       "OA": {
@@ -6396,6 +8701,11 @@
        "0.02": 0.9871832476455374,
        "0.05": 0.9512294783539408,
        "0.1": 0.936224162285617
+      },
+      "CI_lane_first": {
+       "0.02": 1.1683628219438105,
+       "0.05": 1.1467986082955386,
+       "0.1": 1.0933991320697876
       }
      },
      "OA_vs_AC": {

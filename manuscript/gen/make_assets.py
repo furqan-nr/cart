@@ -30,15 +30,16 @@ SHORT = {"observability": "OA", "all_checks": "AC", "cheapest_items": "CH", "out
 # so lines stay distinguishable in greyscale. Everything that is not a strategy (cohort, registration, event group,
 # heat-map shading) uses the neutral navy/rust/ink set below, never a strategy hue.
 COLOR = {"observability": "#0072B2", "all_checks": "#D55E00", "ac_cost": "#CC79A7", "cheapest_items": "#009E73",
-         "output_only": "#666666", "random_items": "#E69F00"}
+         "output_only": "#666666", "random_items": "#E69F00", "lane_first": "#56B4E9"}
 MARK = {"observability": "o", "all_checks": "s", "ac_cost": "D", "cheapest_items": "^", "output_only": "x",
-        "random_items": "v"}
+        "random_items": "v", "lane_first": "P"}
 LS = {"observability": "-", "all_checks": "--", "ac_cost": (0, (3, 1.2, 1, 1.2)), "cheapest_items": ":",
-      "output_only": (0, (4, 2)), "random_items": "-."}
+      "output_only": (0, (4, 2)), "random_items": "-.", "lane_first": (0, (1, 1))}
 LEG = {"observability": "Observability-aware (OA)", "all_checks": "All checks (AC)", "ac_cost": "Cost-aware AC (AC-cost)",
-       "cheapest_items": "Cheapest items (CH)", "output_only": "Output-only (OO)", "random_items": "Random items (20 seeds)"}
+       "cheapest_items": "Cheapest items (CH)", "output_only": "Output-only (OO)", "random_items": "Random items (20 seeds)",
+       "lane_first": "Lane-first CH"}
 INK, MUTED, GRID, SPINE = "#173242", "#53616E", "#E4E9ED", "#7B848D"
-NAVY, RUST, FAINT = "#245E78", "#AE5E3C", "#EFF3F5"
+NAVY, RUST, FAINT = "#1F1F1F", "#8A8A8A", "#EFF3F5"   # neutral: strategy hues are reserved for strategies
 plt.rcParams.update({"font.family": "DejaVu Sans", "pdf.fonttype": 42, "ps.fonttype": 42})
 
 
@@ -145,22 +146,27 @@ def tab_operators(r1, r2):
 
 
 def tab_claims(r1, r2):
-    out = [r"\begin{tabular}{@{}llllll@{}}", r"\toprule",
-           r"Registration & Cohort & A: detected at 5\% (OA/OO/AC/CH) & B: earlier/later, $p$ & "
-           r"C: mean spend 2/5/10\% & C: max spend \\", r"\midrule"]
+    word = lambda ok: "supported" if ok else "not supported"  # noqa: E731
+    out = [r"\begin{tabular}{@{}lccccl@{\hspace{6pt}}cl@{\hspace{6pt}}ccl@{}}", r"\toprule",
+           r" & \multicolumn{5}{c}{A: events detected at 5\% (of 18)} & \multicolumn{2}{c}{B: OA vs AC} & "
+           r"\multicolumn{3}{c}{C: real spend / budget at 2, 5, 10\%} \\",
+           r"\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(l){9-11}",
+           r"Cohort & OA & OO & AC & CH & decision & earlier/later, $p$ & decision & mean ($\le$1.25) & "
+           r"max ($\le$2.0) & decision \\", r"\midrule"]
     for reg, d in (("R2", r2), ("R1", r1)):
+        out.append(r"\multicolumn{11}{@{}l}{\emph{" + reg + (" (estimate from a same-version calibration session)"
+                   if reg == "R2" else " (estimate from Qiskit 2.4.2, scaled)") + r"}} \\")
         for c in d["cohorts"]:
             a = c["claim_A"]["detected_at_5pct"]
             b = c["claim_B"]
             cc = c["claim_C"]["spend_ratio"]
-            mark = lambda s: r"\,\checkmark" if s else r"\,$\times$"  # noqa: E731
             out.append(
-                f"{reg} & {COHORT_LABEL[c['cohort']]} & "
-                f"{a['observability']}/{a['output_only']}/{a['all_checks']}/{a['cheapest_items']}{mark(c['claim_A']['supported'])} & "
-                f"{b['wins']}/{b['losses']}, {b['p']:.4f}{mark(b['supported'])} & "
-                f"{'/'.join(f2(cc[x]['mean']) for x in BUDGETS)}{mark(c['claim_C']['supported'])} & "
-                f"{'/'.join(f2(cc[x]['max']) for x in BUDGETS)} \\\\")
-        if reg.startswith("R2"):
+                f"{COHORT_LABEL[c['cohort']]} & {a['observability']} & {a['output_only']} & {a['all_checks']} & "
+                f"{a['cheapest_items']} & {word(c['claim_A']['supported'])} & "
+                f"{b['wins']}/{b['losses']}, {b['p']:.3f} & {word(b['supported'])} & "
+                f"{'/'.join(f2(cc[x]['mean']) for x in BUDGETS)} & {'/'.join(f2(cc[x]['max']) for x in BUDGETS)} & "
+                f"{word(c['claim_C']['supported'])} \\\\")
+        if reg == "R2":
             out.append(r"\midrule")
     out += [r"\bottomrule", r"\end{tabular}"]
     return "\n".join(out)
@@ -433,10 +439,12 @@ def tab_effects(ex):
 def fig_grid(ex):
     cs = ex["cohorts"]
     fig, axes = plt.subplots(1, 4, figsize=(7.2, 2.4), sharey=True)
-    m = {"OO": "output_only", "AC": "all_checks", "CI": "cheapest_items", "OA": "observability"}
+    m = {"OO": "output_only", "AC": "all_checks", "CI": "cheapest_items", "OA": "observability",
+         "AC_costaware": "ac_cost", "CI_lane_first": "lane_first"}
     for ax, c in zip(axes, cs):
         fs = [float(f) for f in c["grid"]]
-        for k in ("OA", "AC", "CI", "OO"):
+        ax.axhline(18, color=SPINE, lw=0.7, ls=(0, (2, 2)), zorder=0)
+        for k in ("OA", "AC", "AC_costaware", "CI", "CI_lane_first", "OO"):
             s = m[k]
             ys = [c["grid"][f][k]["detected"] for f in c["grid"]]
             ax.plot([100 * f for f in fs], ys, **_line(s, 3.6))
@@ -451,7 +459,7 @@ def fig_grid(ex):
         _style(ax)
     axes[0].set_ylabel("Events detected (of 18)", fontsize=8.5, color=INK)
     h, l = axes[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="upper center", ncol=4, fontsize=7.5, frameon=False, bbox_to_anchor=(0.5, 1.07))
+    fig.legend(h, l, loc="upper center", ncol=6, fontsize=7, frameon=False, bbox_to_anchor=(0.5, 1.07))
     fig.tight_layout(rect=(0, 0, 1, 0.93))
     fig.savefig(FIG / "detection_grid.pdf", bbox_inches="tight")
     plt.close(fig)
@@ -548,7 +556,7 @@ def fig_effects(ex):
             ax.errorbar(v["gmean_ratio"], y, xerr=[[v["gmean_ratio"] - lo], [hi - v["gmean_ratio"]]], fmt=st_["marker"],
                         color=st_["color"], mfc=st_["mfc"], mec=st_["color"], ms=5, lw=1.3, capsize=2.5, zorder=3,
                         label=COHORT_LABEL[c["cohort"]] if i == 0 else None)
-            ax.text(1.02, y, f"{v['wins']}/{v['losses']}/{v['ties']}", fontsize=7, color=st_["color"], va="center",
+            ax.text(1.02, y, f"{v['wins']}/{v['losses']}/{v['ties']}", fontsize=8, color=st_["color"], va="center",
                     ha="left", transform=ax.get_yaxis_transform())
     ax.axvline(1, color=MUTED, ls="--", lw=0.9, zorder=1)
     ax.set_xscale("log")
@@ -558,9 +566,9 @@ def fig_effects(ex):
     ax.set_yticks([-i for i in range(len(comps))], [n for _, n in comps], fontsize=8, color=INK)
     ax.set_ylim(-len(comps) + 0.4, 0.6)
     ax.set_xlabel("Geometric-mean ratio of first-detection cost, OA / comparator (log scale)", fontsize=8, color=INK)
-    ax.text(1.02, 0.42, "earlier/later/\ntied", fontsize=6.5, color=MUTED, ha="left", va="bottom",
+    ax.text(1.02, 0.42, "earlier/later/\ntied", fontsize=7.5, color=MUTED, ha="left", va="bottom",
             transform=ax.get_yaxis_transform())
-    ax.text(0.011, 0.42, "favors OA", fontsize=6.5, color=MUTED, ha="left", va="bottom")
+    ax.text(0.011, 0.42, "favors OA", fontsize=7.5, color=MUTED, ha="left", va="bottom")
     _style(ax)
     ax.yaxis.grid(False)
     ax.xaxis.grid(True, color=GRID, lw=0.6)
