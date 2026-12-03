@@ -1,0 +1,256 @@
+{
+ "note": "exploratory, not registered",
+ "grid": [
+  "0.01",
+  "0.015",
+  "0.02",
+  "0.03",
+  "0.05"
+ ],
+ "cohorts": {
+  "C260": {
+   "registered": {
+    "K_s": 6.3688385969999075,
+    "detected": {
+     "0.01": {
+      "OA": 15,
+      "CI": 16,
+      "AC": 14,
+      "AC_costaware": 16,
+      "CI_lane_first": 15
+     },
+     "0.015": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 18
+     },
+     "0.02": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.03": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 17,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.05": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 18,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     }
+    }
+   },
+   "K3": {
+    "K_s": 3.0,
+    "detected": {
+     "0.01": {
+      "OA": 15,
+      "CI": 16,
+      "AC": 14,
+      "AC_costaware": 16,
+      "CI_lane_first": 15
+     },
+     "0.015": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 18
+     },
+     "0.02": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.03": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 17,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.05": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     }
+    }
+   },
+   "import_only": {
+    "K_s": 1.318713429,
+    "detected": {
+     "0.01": {
+      "OA": 17,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 17
+     },
+     "0.015": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.02": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.03": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 17,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.05": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     }
+    }
+   }
+  },
+  "C231": {
+   "registered": {
+    "K_s": 5.860023807000061,
+    "detected": {
+     "0.01": {
+      "OA": 15,
+      "CI": 15,
+      "AC": 14,
+      "AC_costaware": 14,
+      "CI_lane_first": 15
+     },
+     "0.015": {
+      "OA": 16,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 16
+     },
+     "0.02": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 18
+     },
+     "0.03": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 17,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.05": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 18,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     }
+    }
+   },
+   "K3": {
+    "K_s": 3.0,
+    "detected": {
+     "0.01": {
+      "OA": 15,
+      "CI": 15,
+      "AC": 14,
+      "AC_costaware": 15,
+      "CI_lane_first": 15
+     },
+     "0.015": {
+      "OA": 16,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 16
+     },
+     "0.02": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 18
+     },
+     "0.03": {
+      "OA": 18,
+      "CI": 16,
+      "AC": 17,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.05": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     }
+    }
+   },
+   "import_only": {
+    "K_s": 0.9997761329999999,
+    "detected": {
+     "0.01": {
+      "OA": 15,
+      "CI": 15,
+      "AC": 14,
+      "AC_costaware": 15,
+      "CI_lane_first": 15
+     },
+     "0.015": {
+      "OA": 17,
+      "CI": 17,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 17
+     },
+     "0.02": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 15,
+      "AC_costaware": 16,
+      "CI_lane_first": 18
+     },
+     "0.03": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 17,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     },
+     "0.05": {
+      "OA": 18,
+      "CI": 18,
+      "AC": 18,
+      "AC_costaware": 18,
+      "CI_lane_first": 18
+     }
+    }
+   }
+  }
+ }
+}

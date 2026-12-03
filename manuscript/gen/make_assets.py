@@ -704,6 +704,27 @@ def tab_sensitivity_spend(sv):
     return "\n".join(out)
 
 
+
+def tab_lanepricing(lp):
+    """Lane-pricing sensitivity (posthoc/lane_pricing.py): OA / CH / AC / AC-cost detections, R2 cohorts."""
+    grid = lp["grid"]
+    head = " & ".join(f"{100 * float(g):g}\\%" for g in grid)
+    out = [r"\begin{tabular}{@{}ll" + "c" * len(grid) + r"@{}}", r"\toprule",
+           r"Cohort & Lane fixed cost kept ($K$) & " + head + r" \\", r"\midrule"]
+    names = {"registered": "as registered", "K3": "3\\,s", "import_only": "import only"}
+    for c, rows in lp["cohorts"].items():
+        for i, (k, lab) in enumerate(names.items()):
+            r = rows[k]
+            cells = [" / ".join(str(r["detected"][g][s]) for s in ("OA", "CI", "AC", "AC_costaware")) for g in grid]
+            first = c if i == 0 else ""
+            lab2 = lab if k == "K3" else f"{lab} ({r['K_s']:.2f}\\,s)"
+            out.append(f"{first} & {lab2} & " + " & ".join(cells) + r" \\")
+        out.append(r"\midrule")
+    out[-1] = r"\bottomrule"
+    out.append(r"\end{tabular}")
+    return "\n".join(out)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True)
@@ -737,6 +758,9 @@ def main() -> int:
     if sv.exists():
         (TAB / "sensitivity.tex").write_text(tab_sensitivity(json.loads(sv.read_text())))
         (TAB / "sensitivity_spend.tex").write_text(tab_sensitivity_spend(json.loads(sv.read_text())))
+    lpf = repo / "posthoc" / "lane_pricing.json"
+    if lpf.exists():
+        (TAB / "lanepricing.tex").write_text(tab_lanepricing(json.loads(lpf.read_text())))
     fig_effects(ex)
     fig_ablation(ex)
     fig_grid(ex)
